@@ -1,0 +1,57 @@
+.Alumni-section {
+    width: 100%;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.Alumni-header {
+    height: 340px;
+    background: url("/src/assets/images/schoolbg.png") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.Alumni-header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 14, 14, 0.7);
+    z-index: 1;
+}
+
+.Alumni-header h4 {
+    position: relative;
+    z-index: 2;
+    color: rgb(165, 163, 163);
+    font-weight: 400;
+    font-size: 30px;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 576px) {
+  .Alumni-header {
+    height: 240px;
+     z-index: 0;
+  }
+
+  .Alumni-header h4 {
+    font-size: 20px;
+  }
+
+}
+.Alumni-heading h1{
+    font-size: 40px;
+}
+.p {
+    margin-left: 100px;
+    text-align: justify;
+    width: 70%;
+    line-height: 1.6;
+    margin-top: 20px;
+    color:#000000;
+    font-family: 'Poppins';
+    margin-bottom: 20px;
+    font-size: 18px;
+    align-items: center;
+}

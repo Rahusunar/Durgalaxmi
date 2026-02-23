@@ -1,0 +1,119 @@
+/* Achivers Section */
+.Achivers-section {
+  background:rgb(0, 8, 255);
+  padding: 60px 20px;
+  text-align: center;
+  /* height: auto; */
+  /* position: relative;
+ background-image: url("https://scontent.fbwa5-2.fna.fbcdn.net/v/t39.30808-6/615226001_1513972610736406_4505965357758501624_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeH7cAMWVcZ3DVQ_c9TjJUP2EyDjezokRHETION7OiREcaksiNEWtr1MmzlB3f3XybgY7AOhjaDUbMyFfY6is_U3&_nc_ohc=x0ICKSD-2MYQ7kNvwGWC0rN&_nc_oc=Adl49f9nRXqZLsw15ilm_NS2Yv4hvs8JZwyY07-wKv4d1mLkUwTsN3neATTPceqAngs&_nc_zt=23&_nc_ht=scontent.fbwa5-2.fna&_nc_gid=0K1In4F_oquD4K8l4eGlBA&oh=00_AfsoznfaEc9D13QOB0jOD3-_xagXpDUmi3OM0k2w_FqzzQ&oe=698972F6"); */
+  font-family: "Segoe UI", sans-serif;
+}
+span{
+    color: white;
+    font-weight: 300;
+}
+.Achivers-section h2 {
+  color: white;
+  font-size: 20px;
+  letter-spacing: 2px;
+  /* margin-bottom: 10px; */
+}
+
+.Achivers-section h1 {
+  font-size: 56px;
+  font-weight: 700;
+  color: #fff;
+  /* margin-bottom: 40px; */
+}
+
+.achiver-cards {
+    display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+  justify-content: center;
+  gap: 30px;
+  /* flex-wrap: wrap; */
+}
+
+/* Single Achiver Card */
+.achiver-card {
+  grid-template-columns: repeat(4, 1fr);
+  width: 220px;
+  padding: 20px;
+ /* box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;  */
+}
+
+.achiver-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.achiver-card img {
+  width: 200px;
+  height: 160px;
+  /* background-color: skyblue; */
+  object-fit: cover;
+  /* border-radius: 50%; */
+}
+
+.achiver-card h3 {
+  font-size: 18px;
+  color: #fff;
+  margin-bottom: -8px;
+}
+
+.achiver-card p {
+  font-size: 14px;
+  color: #fff;
+  margin-bottom: -18px;
+  font-weight: 500;
+}
+
+.achiver-card h6 {
+  font-size: 12px;
+  color: #fff;
+  font-weight: 400;
+}
+.a{
+    padding: 10px;
+    /* background-color: #fff; */
+    text-decoration: none;
+    font-size: 30px;
+    color: white;
+}
+/* Responsive */
+@media (max-width: 900px) {
+  .achiver-cards {
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .achiver-card {
+    width: 200px;
+  }
+
+  .Achivers-section h1 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 500px) {
+  .achiver-card {
+    width: 160px;
+    padding: 15px;
+  }
+
+  .achiver-card img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .Achivers-section h1 {
+    font-size: 24px;
+  }
+
+  .Achivers-section h2 {
+    font-size: 16px;
+  }
+}

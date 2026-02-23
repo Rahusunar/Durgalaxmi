@@ -1,0 +1,168 @@
+.Trophics-section {
+    width: 100%;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.Trophics-header {
+    height: 340px;
+    background: url("/src/assets/images/schoolbg.png") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.Trophics-header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 14, 14, 0.7);
+    z-index: 1;
+}
+
+.Trophics-header h4 {
+    position: relative;
+    z-index: 2;
+    color: white;
+    font-weight: 400;
+    font-size: 30px;
+    letter-spacing: 1px;
+}
+
+.Trophics-content {
+    padding: 50px 20px;
+}
+
+.Trophics-content h2 {
+    font-size: 42px;
+    font-weight: 450;
+    text-align: left;
+    margin-left: 30px;
+}
+
+.Trophics-content .highlight {
+    color: #007bff;
+    font-size: 42px;
+    font-weight: 450;
+}
+
+.Trophics-content p {
+    text-align: left;
+    color: #555;
+    font-size: 19px;
+    margin-left: 30px;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.Trophics-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 35px;
+  margin: 30px;
+}
+
+
+.Trophics-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  /* border-radius: 3px; */
+  overflow: hidden;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0px 0px 6px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.Trophics-card:hover {
+  transform: translateY(-6px);
+}
+
+.Trophics-card img {
+  width: 100%;
+  height: 250px;
+  object-fit:cover;
+  display: block;
+  border: 1px solid rgb(240, 238, 238);
+}
+
+/* Text */
+.Trophics-card .cp {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #0b2a4a;
+  /* text-align: center; */
+  line-height: 1.4;
+}
+
+
+@media (max-width: 576px) {
+  .Trophics-header {
+    height: 240px;
+     z-index: 0;
+  }
+
+  .Trophics-header h4 {
+    font-size: 20px;
+  }
+
+}
+@media (max-width: 1200px) {
+  .Trophics-content {
+    padding: 60px 40px;
+  }
+ 
+  .Trophics-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .Trophics-cards {
+    justify-content: center;
+    text-align: justify;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .Trophics-content {
+    padding: 50px 20px;
+  }
+
+  .Trophics-cards {
+    justify-content: center;
+    text-align: justify;
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .Trophics-card {
+    height: auto;
+    
+  }
+
+  .Trophics-card img {
+    height: 220px;
+  }
+  .Trophics-content h2{
+    font-size: 35px;
+  }
+  
+.Trophics-content .highlight {
+    color: #007bff;
+    font-size: 30px;
+    font-weight: 450;
+}
+.Trophics-card .cp {
+font-size: 18px;
+  line-height: 1.4;
+  margin-left: 10px;
+}
+}

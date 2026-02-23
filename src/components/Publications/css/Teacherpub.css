@@ -1,0 +1,145 @@
+.publicationTeacher-section {
+    width: 100%;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.publicationTeacher-header {
+    height: 340px;
+    background: url("/src/assets/images/schoolbg.png") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.publicationTeacher-header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 14, 14, 0.7);
+    z-index: 1;
+}
+
+.publicationTeacher-header h4 {
+    position: relative;
+    z-index: 2;
+    color: white;
+    font-weight: 400;
+    font-size: 60px;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 560px) {
+    .publicationTeacher-header {
+        height: 240px;
+        z-index: 0;
+    }
+
+    .publicationTeacher-header h4 {
+        font-size: 50px;
+    }
+
+}
+
+.publicationTeacher-card {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+    /* padding: 10px 0; */
+    margin: 70px;
+    margin-bottom: -40px;
+    border-bottom: 1px solid #cbd7ff;
+    /* thin blue line */
+}
+
+
+.publicationTeacher-img img {
+    width: 160px;
+    height: 130px;
+    object-fit: cover;
+    margin-bottom: 10px;
+    padding-left: 10px;
+}
+
+.heading h1 {
+    font-size: 50px;
+    font-weight: 400;
+    padding: 50px 0px 0px 100px;
+}
+
+.heading span {
+    font-weight: 400;
+    color: red;
+
+}
+
+.publicationTeacher-content h2 {
+    font-size: 24px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    font-family: 'poppins';
+    color: black;
+}
+
+.publicationTeacher-date {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+
+    color: gray;
+    margin-bottom: 20px;
+}
+
+
+.publicationTeacher-buttons {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.publicationTeacher-buttons button {
+    padding: 5px 46px;
+    background:#EB3A3A;
+    border: none;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.publicationTeacher-buttons button:hover {
+    background: #084db6;
+}
+
+.publicationTeacher-buttons a {
+    font-size: 17px;
+    color:#0059FF;
+    text-decoration: none;
+    font-weight: 400;
+}
+
+.publicationTeacher-buttons a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+
+    .publicationTeacher-header h4 {
+        font-size: 40px;
+    }
+
+    .publicationTeacher-card {
+        align-items: center;
+        flex-direction: column;
+    }
+
+    h1 {
+        font-size: 25px;
+        margin-left: -20px;
+    }
+
+    .publicationTeacher-content h2 {
+        font-size: 15px;
+    }
+}

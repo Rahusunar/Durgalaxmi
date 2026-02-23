@@ -1,0 +1,48 @@
+{ "UpNav":{
+    "School Name": "श्री दुर्गालक्ष्मी नमुना माध्यमिक विद्यालय",
+    "Address":"गोदावरी-०२,अत्तरिया,कैलाली"
+
+},
+  "navbar": {
+    "home": "गृहपृष्ठ",
+    "about": "हाम्रो बारेमा",
+    "Introduction/Overview": "परिचय/अवलोकन",
+    "Principal's Message": "प्रधानाध्यापकको सन्देश",
+    "Chairperson's Message": "अध्यक्षको सन्देश",
+    "Vision, Mission & Values": "दृष्टि, मिशन र मूल्यहरू",
+    "History of Durgalaxmi": "दुर्गालक्ष्मीको इतिहास",
+    "Our Team": "हाम्रो टोली",
+    "contact": "सम्पर्क",
+    "Academics": "शिक्षाविद्हरू",
+    "Academic Programs": "शैक्षिक कार्यक्रमहरू",
+    "Learning Resources": "शिक्षण स्रोतहरू",
+    "Scholarships Programs": "छात्रवृत्ति कार्यक्रमहरू",
+    "Evaluation & Grading": "मूल्यांकन र ग्रेडिङ",
+    "Latest Updates": "ताजा अपडेटहरू",
+    "Notices": "सूचनाहरू",
+    "News & Events": "समाचार र घटनाहरू",
+    "Academic Calendar": "शैक्षिक पात्रो",
+    "Gallery": "ग्यालरी",
+    "Bus routes": "बस मार्गहरू",
+    "Student Life": "विद्यार्थी जीवन",
+    "Activities": "गतिविधिहरू",
+    "Sports": "खेलकुद",
+    "Leadership": "नेतृत्व",
+    "Facilities": "सुविधाहरू",
+    "Community Engagement": "समुदाय संलग्नता",
+    "Achievements": "उपलब्धिहरू",
+    "Board Toppers": "बोर्ड टपर्स",
+    "Trophies": "ट्रॉफीहरू",
+    "Awards and Recognitions": "पुरस्कार र मान्यताहरू",
+    "Alumni Success": "पूर्व छात्र सफलता",
+    "Publications": "प्रकाशनहरू",
+    "School Publications": "स्कूल प्रकाशनहरू",
+    "Teachers' Publications": "शिक्षकहरूको प्रकाशनहरू",
+    "Students' Publications": "विद्यार्थी प्रकाशनहरू"
+    
+  },
+  "home": {
+    "title": "WebSaathy मा स्वागत छ",
+    "description": "हामी आधुनिक वेबसाइट र एप्लिकेशन बनाउँछौं।"
+  }
+}

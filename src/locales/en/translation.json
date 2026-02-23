@@ -1,0 +1,46 @@
+{ "UpNav":{
+    "School Name": "Shree Durgalaxmi Model Secondary School",
+    "Address":"Godawari-02,Attariya,kailali"
+},
+  "navbar": {
+    "home": "Home",
+    "about": "About",
+    "Introduction/Overview": "Introduction/Overview",
+    "Principal's Message": "Principal's Message",
+    "Chairperson's Message": "Chairperson's Message",
+    "Vision, Mission & Values": "Vision, Mission & Values",
+    "Our Team": "Our Team",
+    "History of Durgalaxmi": "History of Durgalaxmi",
+    "contact": "Contact",
+    "Academics": "Academics",
+    "Academic Programs": "Academic Programs",
+    "Learning Resources": "Learning Resources",
+    "Scholarships Programs": "Scholarships Programs",
+    "Evaluation & Grading": "Evaluation & Grading",
+    "Latest Updates": "Latest Updates",
+    "Notices": "Notices",
+    "News & Events": "News & Events",
+    "Academic Calendar": "Academic Calendar",
+    "Gallery": "Gallery",
+    "Bus routes": "Bus routes",
+    "Student Life": "Student Life",
+    "Activities": "Activities",
+    "Sports": "Sports",
+    "Leadership": "Leadership",
+    "Facilities": "Facilities",
+    "Community Engagement": "Community Engagement",
+    "Achievements": "Achievements",
+    "Board Toppers": "Board Toppers",
+    "Trophies": "Trophies",
+    "Awards and Recognitions": "Awards and Recognitions",
+    "Alumni Success": "Alumni Success",
+    "Publications": "Publications",
+    "School Publications": "School Publications",
+    "Teachers' Publications": "Teachers' Publications",
+    "Students' Publications": "Students' Publications"
+  },
+  "home": {
+    "title": "Welcome to WebSaathy",
+    "description": "We build modern websites and applications."
+  }
+}

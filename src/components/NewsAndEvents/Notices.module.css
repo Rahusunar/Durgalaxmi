@@ -1,0 +1,114 @@
+.container {
+  font-family: sans-serif;
+  padding: 20px;
+  margin: 1rem 3rem;
+}
+
+.latestNotices h2,
+.allNotices h2 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.noticesGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.notice {
+  background-color: #fff;
+  border-radius: 5px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  border-left: 5px solid #3498db;
+}
+
+.noticeContent {
+  display: flex;
+  flex-direction: column;
+}
+
+.noticeTitle {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.noticeDate {
+  font-size: 12px;
+  color: #777;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+@media (min-width: 768px) {
+  .noticesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1200px) {
+  .container {
+    padding: 30px;
+  }
+
+  .latestNotices h2,
+  .allNotices h2 {
+    font-size: 2em;
+  }
+
+  .noticeTitle {
+    font-size: 1.2em;
+  }
+
+  .noticeDate {
+    font-size: 0.9em;
+  }
+}
+
+
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 32px;
+  height: 32px;
+  margin: 0 0.25rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #fff;
+  color: #333;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+
+.button:hover {
+  background-color: #f0f0f0;
+}
+
+.active {
+  background-color: #007bff;
+  color: #fff;
+  border-color: #007bff;
+}
+
+.active:hover {
+  background-color: #0069d9;
+  border-color: #0062cc;
+}
+
+.ellipsis {
+  margin: 0 0.5rem;
+  color: #666;
+}

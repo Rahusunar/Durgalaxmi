@@ -1,0 +1,145 @@
+.publicationStudent-section {
+    width: 100%;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.publicationStudent-header {
+    height: 340px;
+    background: url("/src/assets/images/schoolbg.png") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.publicationStudent-header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 14, 14, 0.7);
+    z-index: 1;
+}
+
+.publicationStudent-header h4 {
+    position: relative;
+    z-index: 2;
+    color: white;
+    font-weight: 400;
+    font-size: 60px;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 560px) {
+    .publicationStudent-header {
+        height: 240px;
+        z-index: 0;
+    }
+
+    .publicationStudent-header h4 {
+        font-size: 50px;
+    }
+
+}
+
+.publicationStudent-card {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+    /* padding: 10px 0; */
+    margin: 70px;
+    margin-bottom: -40px;
+    border-bottom: 1px solid #cbd7ff;
+    /* thin blue line */
+}
+
+
+.publicationStudent-img img {
+     width: 160px;
+    height: 130px;
+    object-fit: cover;
+    margin-bottom: 10px;
+    padding-left: 10px;
+}
+
+.heading-Student h1 {
+    font-size: 50px;
+    font-weight: 400;
+    padding: 50px 0px 0px 100px;
+}
+
+.heading-Student span {
+    font-weight: 400;
+    color: green;
+
+}
+
+.publicationStudent-content h2 {
+    font-size: 24px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    font-family: 'poppins';
+    color: black;
+}
+
+.publicationStudent-date {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+
+    color: gray;
+    margin-bottom: 20px;
+}
+
+
+.publicationStudent-buttons {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.publicationStudent-buttons button {
+    padding: 5px 40px;
+    background:green;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.publicationStudent-buttons button:hover {
+    background: #084db6;
+}
+
+.publicationStudent-buttons a {
+    font-size: 17px;
+    color:#0059FF;
+    text-decoration: none;
+    font-weight: 400;
+}
+
+.publicationStudent-buttons a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+
+    .publicationStudent-header h4 {
+        font-size: 40px;
+    }
+
+    .publicationStudent-card {
+        align-items: center;
+        flex-direction: column;
+    }
+
+    h1 {
+        font-size: 25px;
+        margin-left: -20px;
+    }
+
+    .publicationStudent-content h2 {
+        font-size: 15px;
+    }
+}

@@ -1,0 +1,128 @@
+.container {
+  font-family: sans-serif;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.container h1 {
+  color: #0047ab;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.container p {
+  color: #333;
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.scholarshipContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+.scholarshipCard {
+  width: 300px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  text-align: left;
+}
+
+.icon {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 10px;
+}
+
+.scholarshipCard h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #0047ab;
+}
+
+.scholarshipCard ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.scholarshipCard li {
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.viewDetailsButton {
+  background-color: #0066cc;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 15px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.viewDetailsButton:hover {
+  background-color: #0052a3;
+}
+
+.viewDetailsButtonGreen {
+  background-color: #228B22;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 15px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.viewDetailsButtonGreen:hover {
+    background-color: #1a691a;
+}
+
+.viewDetailsButtonRed {
+  background-color: #dc143c;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 15px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.viewDetailsButtonRed:hover {
+  background-color: #b01031;
+}
+
+.container h2 {
+  font-size: 2rem;
+  margin-top: 30px;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .scholarshipCard {
+    width: 100%;
+  }
+}
+
+.Merit{
+    color: #0071B7;
+}
+.Sports{
+    color: #E02D39;
+}
+.NeedBased{
+    color: #127F3C;
+}

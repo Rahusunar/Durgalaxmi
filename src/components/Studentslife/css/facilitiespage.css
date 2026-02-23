@@ -1,0 +1,243 @@
+.facilities-section {
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.facilities-header {
+  height: 340px;
+  background: url("/src/assets/images/schoolbg.png") no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+
+}
+
+.facilities-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 14, 14, 0.7);
+  z-index: 1;
+}
+
+.facilities-header h4 {
+  position: relative;
+  z-index: 2;
+  color: rgb(160, 156, 156);
+  font-weight: 400;
+  font-size: 30px;
+  letter-spacing: 1px;
+}
+
+
+.facilities-content {
+  /* max-width: 1400px; */
+  width: 100%;
+  height: auto;
+  padding: 0 20px 50px 20px;
+  /* background-color: #007bff; */
+  text-align: left;
+  /* background-color: rgb(157, 70, 70); */
+  border-radius: 8px;
+}
+
+.facilities-content h2 {
+  font-size: 62px;
+  margin-left: 100px;
+  font-weight: 450;
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+.facilities-content .highlight {
+  color: #007bff;
+  font-size: 54px;
+  margin-left: 10px;
+  font-weight: 450;
+
+}
+
+.facilities-content p {
+  text-align: left;
+  color: #555;
+  margin-left: 100px;
+  margin-bottom: 40px;
+  font-size: 19px;
+}
+
+.facilities-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.facilities-card {
+  background-color: white;
+  border-radius: 10px;
+  /* box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); */
+  width: 390px;
+  height: 350px;
+  margin: 10px;
+  overflow: hidden;
+  /* background-color: #007bff; */
+  border: 1px solid rgb(220, 218, 218);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.facilities-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.facilities-card h3 {
+  margin: 0px 12px;
+  font-size: 24px;
+  font-weight: 400;
+  text-align: left;
+}
+
+.facilities-card .cp {
+  margin: 2px 12px;
+  font-size: 17px;
+  width: 90%;
+  text-align: left;
+}
+
+.facilities-container {
+  width: 100%;
+  /* background-color: #555; */
+  position: relative;
+  padding-left: 120px;
+}
+
+.facilities-container h2 {
+  font-size: 60px;
+  font-weight: 500;
+  margin-left: -10px;
+  /* background-color: #007bff; */
+
+}
+
+.facilities-container .highlight {
+  color: #0d6efd;
+}
+
+.facility-card {
+  height: 60%;
+  width: 90%;
+  gap: 90px;
+  display: grid;
+  background-color: white;
+  grid-template-columns: 45% 55%;
+  border-radius: 6px;
+  overflow: hidden;
+  justify-content: center;
+  align-items: center;
+  /* box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);  */
+}
+
+.facility-card.blue-bg {
+  background: #0d6efd;
+  color: #fff;
+}
+
+.facility-card.white-bg {
+  background: white;
+  color: #000;
+}
+
+.facility-image {
+  width: 100%;
+}
+
+.facility-image img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+}
+
+.facility-content {
+  padding: 30px;
+  width: 50%;
+}
+
+.facility-content h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.facility-content ul {
+  padding-left: 18px;
+}
+
+.facility-content li {
+  font-size: 16px;
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+.facility-card.blue-bg li {
+  color: #fff;
+}
+
+@media (max-width: 992px) {
+  .facilities-header
+  {
+    z-index: 0;
+  }
+  .facility-card {
+    display: flex;
+    flex-direction: column;  
+    align-items: center;   
+    justify-content: flex-start;
+    /* gap: 20px;               */
+    /* height: auto; */
+    /* width: 90%;              */
+    /* margin: 20px auto;      */
+  }
+
+  .facility-image img {
+    width: 100%;
+    height: auto; 
+    display: block;
+  }
+
+  .facility-content {
+    width: 100%;
+    padding: 20px; /* adjust padding for smaller screens */
+    text-align: center; /* optional: center text if you want */
+  }
+}
+
+/* Extra small devices - phones */
+@media (max-width: 576px) {
+  .facilities-container{
+    text-align: left;
+background-color: #02070b;
+  }
+  .facility-card {
+    width: 95%;       /* slightly smaller for padding */
+    gap: 15px;
+    background-color: #02070b;
+    margin-left: -30px;
+    margin: 15px auto;  }
+
+  .facility-content {
+    padding: 15px;
+  }
+
+  .facility-content h3 {
+    font-size: 20px;
+  }
+
+  .facility-content li {
+    font-size: 15px;
+  }
+}

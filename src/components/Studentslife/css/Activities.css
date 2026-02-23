@@ -1,0 +1,202 @@
+/* General Section */
+.activities-section {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.activities-header {
+    height: 340px;
+    background: url("/src/assets/images/schoolbg.png") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.activities-header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 14, 14, 0.7);
+    z-index: 1;
+}
+
+.activities-header h4 {
+    position: relative;
+    z-index: 2;
+    color: rgb(160, 156, 156);
+    font-weight: 400;
+    font-size: 30px;
+    letter-spacing: 1px;
+}
+
+.activities-content {
+    width: 100%;
+    height: auto;
+    padding: 0 20px 50px 20px;
+    text-align: center;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.activities-content h2 {
+    font-size: 42px;
+    margin-left: 100px;
+    font-weight: 450;
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+.activities-content .highlight {
+    color: #007bff;
+    font-size: 40px;
+    font-weight: 450;
+}
+
+.activities-content p {
+    text-align: left;
+    color: #555;
+    margin-left: 100px;
+    margin-bottom: 40px;
+    font-size: 19px;
+}
+
+.activities-cards
+{
+     display: flex;
+    justify-content: center; 
+    align-items: center;
+    text-align: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 0 auto;
+    padding: 20px;
+    
+}
+.ncc-cards {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    text-align: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 0 auto;
+    padding: 20px;
+    
+}
+
+.activity-card,
+.ncc-card {
+    
+    background-color: white;
+    border-radius: 10px;
+    width: 390px;
+    height: 350px;
+    /* margin: 10px 0;  */
+    overflow: hidden;
+    border: 1px solid rgb(220, 218, 218);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.activity-card img,
+.ncc-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.activity-card h3,
+.ncc-card h3 {
+    margin: 0px 12px;
+    font-size: 24px;
+    font-weight: 400;
+    text-align: left;
+}
+
+.activity-card .cp {
+    margin: 2px 12px;
+    font-size: 17px;
+    width: 90%;
+    text-align: left;
+}
+
+.ncc-card .np {
+    margin: 2px 12px;
+    font-size: 17px;
+    width: 80%;
+    text-align: left;
+}
+
+/* NCC */
+.NCC .h2 {
+    font-size: 50px;
+}
+
+.NCC .highlight {
+    font-size: 50px;
+}
+
+/* Media Queries */
+@media (max-width: 1024px) {
+  .activities-header{
+    z-index: 0;
+  }
+    .activity-card,
+    .ncc-card {
+        width: 45%;
+    }
+
+    .activities-content h2,
+    .activities-content p {
+        margin-left: 40px;
+    }
+
+    .NCC .h2,
+    .NCC .highlight {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .activity-card,
+    .ncc-card {
+        width: 90%;
+    }
+
+    .activities-content h2,
+    .activities-content p {
+        margin-left: 20px;
+        font-size: 28px;
+    }
+
+    .activities-header h4 {
+        font-size: 22px;
+    }
+
+    .NCC .h2,
+    .NCC .highlight {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 480px) {
+    .activity-card,
+    .ncc-card {
+        width: 100%;
+    }
+
+    .activities-content h2 {
+        font-size: 24px;
+        margin-left: 15px;
+    }
+
+    .activities-content p {
+        font-size: 16px;
+        margin-left: 15px;
+    }
+
+    .NCC .h2,
+    .NCC .highlight {
+        font-size: 30px;
+    }
+}

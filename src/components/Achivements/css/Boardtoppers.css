@@ -1,0 +1,213 @@
+.Academic-section {
+  width: 100%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.Academic-header {
+  height: 340px;
+  background: url("/src/assets/images/schoolbg.png") no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.Academic-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 14, 14, 0.7);
+  z-index: 1;
+}
+
+.Academic-header h4 {
+  position: relative;
+  z-index: 2;
+  color: rgb(165, 163, 163);
+  font-weight: 400;
+  font-size: 30px;
+  letter-spacing: 1px;
+}
+
+.Academic-main {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 40px 80px;
+}
+
+.Academic-left {
+  flex: 3;
+}
+
+.studentAcademic-section h1 {
+  font-size: 45px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.studentAcademic-section p {
+  font-size: 17px;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+.highlights {
+  color: #0d6efd;
+}
+
+.class-title {
+  font-size: 35px;
+  font-weight: 500;
+  color: #444;
+  margin-bottom: 30px;
+}
+
+.Academic-cards {
+  display: grid;
+    flex-direction: column;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: -15%;
+  /* background-color: #0d6efd; */
+}
+
+.Academic-card {
+  text-align: center;
+  gap: 20px;
+  z-index: 0;
+  
+}
+
+.img img {
+  height: 130px;
+  width: 140px;
+  position: relative;
+ left: 89%;
+ bottom: 100px;
+}
+
+.Academic-card img {
+  width: 100%;
+  max-width: 240px;
+  height: 220px;
+  object-fit: cover;
+}
+
+.Academic-card h3 {
+  font-size: 18px;
+  font-weight: 500;
+  margin-top: 12px;
+  color: #444;
+}
+
+.Academic-card p {
+  font-size: 14px;
+  color: #666;
+  margin: 5px 0;
+}
+
+.Academic-card h6 {
+  font-size: 13px;
+  font-weight: 500;
+  color: #555;
+}
+
+.second{
+  margin-top: 10%;
+}
+.second .class-title {
+  font-size: 40px;
+  font-weight: 500;
+  color: #444;
+  
+}
+.second .Academic-cards{
+  margin-top: 30px;
+}
+.Academic-sidebar {
+  flex: 1;
+}
+
+.Academic-box {
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #ddd;
+  background: white;
+}
+
+.Academic-title {
+  background: #0d6efd;
+  color: white;
+  padding: 15px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.Academic-box ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.Academic-box ul li {
+  border-top: 1px solid #ddd;
+}
+
+.Academic-box ul li a {
+  display: block;
+  padding: 15px;
+  text-decoration: none;
+  color: #555;
+  font-size: 15px;
+}
+
+.Academic-box ul li a:hover {
+  background: yellow;
+  color: #222;
+  font-weight: 500;
+}
+
+@media (max-width: 992px) {
+  .Academic-main {
+    flex-direction: column;
+    padding: 30px 30px;
+  }
+
+  .achiver-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .Academic-sidebar {
+    width: 100%;
+  }
+}
+
+
+@media (max-width: 576px) {
+  .Academic-header {
+    height: 240px;
+  }
+
+  .Academic-header h4 {
+    font-size: 20px;
+  }
+
+  .studentAcademic-section h1 {
+    font-size: 32px;
+  }
+
+  .class-title {
+    font-size: 28px;
+  }
+
+  .achiver-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .Academic-main {
+    padding: 20px 15px;
+  }
+}

@@ -1,0 +1,88 @@
+
+.facilities-section {
+  padding:0 60px ;
+   text-align: center;
+  font-family: 'McLaren';
+  margin-bottom: 40px;
+  
+}
+
+.facilities-section h2 {
+  font-size: 3rem;
+  font-weight: 900;
+   text-align: left;
+  color: #4b5563;
+  margin-bottom: 0.5rem;
+}
+
+.facilities-section p.description {
+  margin-top: 0.75rem;
+ font-size: 20px;
+ line-height: 1.2;
+ text-align: left;
+ letter-spacing:0.09ch;
+  color: #6b7280;
+}
+
+span {
+  color: #4877CE;
+}
+
+.facilities-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  /* background-color: #0059FF; */
+  max-width: 1100px;
+  margin: 2.5rem auto 0 auto;
+}
+
+
+.facility-card {
+  height: 4.5rem;
+  background-color: #e0f2fe;
+  /* border-radius: 0.75rem; */
+  display: flex;
+  align-items: center;
+  padding: 0 1rem;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  gap: 20px;
+
+}
+
+.facility-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.facility-icon {
+  font-size: 2.5rem;
+  color: #374151;
+}
+
+.facility-text {
+  font-weight: 500;
+  color: #374151;
+  
+  font-size: 1.3rem;
+}
+
+.read-more-btn {
+  padding:7px 15px;
+  background-color: #2563eb;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.read-more-btn:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-2px);
+}

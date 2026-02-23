@@ -1,0 +1,59 @@
+import React from 'react'
+import "../Studentslife/css/community.css"
+import activityImg from "/src/assets/images/activityImg.jpg";
+import Navbar from '../Home/Navbar'
+import Footer from '../Home/Footer'
+
+function CommunityEngagement() {
+    const CommunityData = [
+        { title: "Cultural Programs", paragraph: "Celebrating diverse festivals and traditions", img: activityImg },
+        { title: "Quizzes and Debates", paragraph: "Improving confidence and communication skills", img: activityImg },
+        { title: "Arts and Creativity", paragraph: "Encouraging imagination and innovation", img: activityImg },
+        { title: "Quizzes and Debates", paragraph: "Improving confidence and communication skills", img: activityImg },
+        { title: "Arts and Creativity", paragraph: "Encouraging imagination and innovation", img: activityImg },
+        { title: "Quizzes and Debates", paragraph: "Improving confidence and communication skills", img: activityImg },
+        { title: "Arts and Creativity", paragraph: "Encouraging imagination and innovation", img: activityImg },
+        { title: "Quizzes and Debates", paragraph: "Improving confidence and communication skills", img: activityImg },
+        { title: "Arts and Creativity", paragraph: "Encouraging imagination and innovation", img: activityImg },
+    ];
+
+  return (
+    <>
+    <Navbar />
+     <div className="Community-section">
+            <div className="Community-header">
+                <h4>Student Life &gt; Community Engagement </h4>
+            </div>
+             <div className="Community-content">
+                <h2> Our<span className='highlight'> Community Engagement Programs </span></h2>
+                <p>Durgalaxmi Model Secondary School places strong emphasis on physical education and competitive sports as an essential part of holistic student development. The school actively participates in all major inter-school sports competitions, including district, municipal, and regional level events.
+                    <p>
+                        Our students regularly represent the school in prestigious tournaments such as the Rastrapati Running Shield, inter-school athletics meets, and various sports championships organized by educational and sports authorities. Through these platforms, students develop discipline, teamwork, leadership, and competitive spirit.
+                    </p>
+                    <p>
+                        The school also organizes an Annual Sports Day, providing every student the opportunity to participate in track and field events, team sports, and recreational games. This event encourages inclusiveness, physical fitness, and school-wide engagement beyond academics.
+                    </p>
+                    With regular training, dedicated supervision, and structured practice sessions, Durgalaxmi Model Secondary School strives to promote sportsmanship, healthy competition, and excellence in sports alongside academic achievement.</p>
+            </div>
+            <div className="Community">
+                <h1> List of Programs</h1>
+               
+              <div className="Community-cards">
+                    {CommunityData.map((Community, index) => (
+                        <div key={index} className="Community-card">
+                            <img src={Community.img} alt={Community.title} />
+                            <h3>{Community.title}</h3>
+                            <p className="cp">{Community.paragraph}</p>
+                        </div>
+                        
+                    ))}
+                </div>
+
+                    </div>
+            </div>
+    <Footer />
+    </>
+  )
+}
+
+export default CommunityEngagement

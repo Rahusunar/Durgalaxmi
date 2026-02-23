@@ -1,0 +1,40 @@
+@import "tailwindcss";
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+html, body, #root {
+  height: 100%;
+  width: 100%;
+
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+body{
+   font-size: 14px;
+}
+
+
+/* Hide scrollbar for Chrome, Safari */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for Firefox */
+html {
+  scrollbar-width: none;
+}
+
+/* Hide scrollbar for IE */
+body {
+  -ms-overflow-style: none;
+}
+
+
+/* Tablet & Desktop */
+@media (min-width: 768px) {
+  body {
+    font-size: 16px;
+  }
+}

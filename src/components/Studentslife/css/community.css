@@ -1,0 +1,264 @@
+.Community-section {
+    width: 100%;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.Community-header {
+    height: 340px;
+    background: url("/src/assets/images/schoolbg.png") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+
+}
+
+.Community-header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 14, 14, 0.7);
+    z-index: 1;
+}
+
+.Community-header h4 {
+    position: relative;
+    z-index: 2;
+    color: rgb(165, 163, 163);
+    font-weight: 400;
+    font-size: 30px;
+    letter-spacing: 1px;
+}
+
+
+.Community-content {
+  max-width: 1350px;
+  padding: 40px 85px;
+  text-align: left;
+}
+
+.Community-content h2 {
+  font-size: 45px;
+  font-weight: 500;
+  margin-bottom: 15px;
+  /* text-align: center; */
+}
+
+.Community-content .highlight {
+    color: #007bff;
+    font-size: 45px;
+    font-weight: 450;
+
+}
+.Community-content p {
+  margin-bottom: 10px;  
+  line-height: 1.6;
+  font-size: 19px;
+  color: #444;
+  text-align: justify;
+}
+.Community h1{
+    font-size: 60px;
+    font-weight: 500;
+    padding:10px 80px;
+     color: #444;
+}
+.Community-cards{
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    text-align: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 0 auto;
+    padding: 20px;
+    max-width: 1500px;
+
+}
+
+.Community-card {
+    background-color: white;
+    border-radius: 10px;
+    width: 390px;
+    height: 350px;
+    /* margin: 10px 0;  */
+    overflow: hidden;
+    border: 1px solid rgb(220, 218, 218);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.Community-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.Community-card h3 {
+    margin: 0px 12px;
+    font-size: 24px;
+    font-weight: 400;
+    text-align: left;
+}
+
+.Community-card .cp {
+    margin: 2px 12px;
+    font-size: 17px;
+    width: 90%;
+    text-align: left;
+}
+
+@media (max-width: 1200px) {
+  .Community-content {
+    padding: 40px 50px;
+  }
+
+  .Community h1 {
+    font-size: 50px;
+    padding: 10px 50px;
+  }
+
+  .Community-card {
+    width: 350px;
+  }
+}
+
+@media (max-width: 992px) {
+  .Community-content {
+    padding: 30px 30px;
+  }
+
+  .Community-content h2 {
+    font-size: 38px;
+  }
+
+  .Community-content .highlight {
+    font-size: 38px;
+  }
+
+  .Community-content p {
+    font-size: 17px;
+  }
+
+  .Community h1 {
+    font-size: 45px;
+    padding: 10px 30px;
+    text-align: center;
+  }
+
+  .Community-cards {
+    gap: 20px;
+  }
+
+  .Community-card {
+    width: 320px;
+    height: auto;
+  }
+
+  .Community-card img {
+    height: 220px;
+  }
+}
+@media (max-width: 768px) {
+  .Community-header {
+    height: 250px;
+  }
+
+  .Community-header h4 {
+    font-size: 24px;
+  }
+
+  .Community-content {
+    padding: 25px 20px;
+    text-align: center;
+  }
+
+  .Community-content h2 {
+    font-size: 32px;
+    text-align: center;
+  }
+
+  .Community-content .highlight {
+    font-size: 32px;
+  }
+
+  .Community-content p {
+    font-size: 16px;
+    text-align: justify;
+  }
+
+  .Community h1 {
+    font-size: 38px;
+    padding: 10px 20px;
+    text-align: center;
+  }
+
+  .Community-cards {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .Community-card {
+    width: 90%;
+    height: auto;
+    margin: 0 auto;
+  }
+
+  .Community-card img {
+    height: 200px;
+  }
+
+  .Community-card h3 {
+    font-size: 22px;
+  }
+
+  .Community-card .cp {
+    font-size: 16px;
+  }
+}
+@media (max-width: 576px) {
+  .Community-header {
+    height: 220px;
+  }
+
+  .Community-header h4 {
+    font-size: 20px;
+  }
+
+  .Community-content {
+    padding: 20px 15px;
+  }
+
+  .Community-content h2 {
+    font-size: 28px;
+  }
+
+  .Community-content .highlight {
+    font-size: 28px;
+  }
+
+  .Community-content p {
+    font-size: 15px;
+  }
+
+  .Community h1 {
+    font-size: 32px;
+    padding: 10px 15px;
+  }
+
+  .Community-card {
+    width: 95%;
+  }
+
+  .Community-card img {
+    height: 180px;
+  }
+
+  .Community-card h3 {
+    font-size: 20px;
+  }
+
+  .Community-card .cp {
+    font-size: 15px;
+  }
+}

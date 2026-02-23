@@ -1,0 +1,383 @@
+.Leadership-section {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  width: 100%;
+  overflow-x: hidden;
+}
+.Leaders-header {
+  height: 340px;
+  background: url("/src/assets/images/schoolbg.png") no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.Leaders-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 14, 14, 0.7);
+  z-index: 1;
+}
+
+.Leaders-header h4 {
+  position: relative;
+  z-index: 2;
+  color: rgb(160, 156, 156);
+  font-weight: 400;
+  font-size: 30px;
+  letter-spacing: 1px;
+  text-align: center;
+  padding: 0px 15px;
+}
+
+.leadership-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 60px 80px;
+  gap: 40px;
+}
+
+.studentleader-section {
+  width: 60%;
+}
+
+.studentleader-section h1 {
+  font-size: 60px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.studentleader-section .highlights {
+  color: #005eff;
+}
+
+.studentleader-section p {
+  font-size: 26px;
+  color: gray;
+  margin-bottom: 60px;
+}
+
+.Leader-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 160px;
+}
+
+
+.Leaders-card {
+  width: 140%;
+  height: 360px;
+  background: #fff;
+  border: 2px solid #eee;
+  border-radius: 15px;
+  text-align: center;
+  padding: 40px 20px;
+  position: relative;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.yellow-line {
+  width: 85%;
+  height: 10px;
+  background: #f5e400;
+  border-radius: 0px 0px 30px 30px;
+  position: absolute;
+  top: 0px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.leader-img img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  margin-top: 20px;
+  object-fit: cover;
+}
+
+.Leaders-card h2 {
+  font-size: 24px;
+  margin-top: 20px;
+  color: #333;
+  font-weight: 500;
+}
+
+.Leaders-card p {
+  font-size: 20px;
+  color: gray;
+  margin-top: 8px;
+}
+.student-sidebar {
+  width: 28%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.sidebar-box {
+  width: 100%;
+  max-width: 330px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #f3f3f3;
+  box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.sidebar-title {
+  background: #005eff;
+  color: white;
+  font-size: 28px;
+  font-weight: 500;
+  padding: 20px;
+  text-align: center;
+}
+
+.sidebar-box ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sidebar-box ul li {
+  border-bottom: 1px solid #cfcfcf;
+  padding: 22px 20px;
+  font-size: 22px;
+  background: #f3f3f3;
+  transition: 0.3s;
+}
+
+.sidebar-box ul li a {
+  text-decoration: none;
+  color: #555;
+  display: block;
+}
+
+
+.sidebar-box ul li:hover {
+  background: yellow;
+  cursor: pointer;
+}
+
+.sidebar-box ul li.active a {
+  color: #333;
+}
+.HouseLeadership-section {
+  padding: 60px 80px;
+}
+
+.HouseLeadership-section h1 {
+  font-size: 45px;
+  font-weight: 500;
+  margin-bottom: 50px;
+  color: #333;
+}
+
+.HouseLeader-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 60px;
+}
+
+.HouseLeader-card {
+  width: 100%;
+  height: 360px;
+  background: #fff;
+  border: 2px solid #eee;
+  border-radius: 15px;
+  text-align: center;
+  padding: 40px 20px;
+  position: relative;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.house-yellow-line {
+  width: 85%;
+  height: 10px;
+  background: #005eff;
+  border-radius: 0px 0px 30px 30px;
+  position: absolute;
+  top: 0px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.house-leader-img img {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  margin-top: 20px;
+  object-fit: cover;
+}
+
+.HouseLeader-card h2 {
+  font-size: 22px;
+  margin-top: 20px;
+  color: #333;
+  font-weight: 500;
+}
+
+.HouseLeader-card p {
+  font-size: 18px;
+  color: gray;
+  margin-top: 6px;
+}
+
+.HouseLeader-card .club-name {
+  font-size: 18px;
+  font-weight: 500;
+  color: #005eff;
+  margin-top: 10px;
+}
+@media (max-width: 768px) {
+  .Leaders-header {
+    z-index: 0;
+  }
+  .Leaders-card {
+    width: 100%; 
+    margin-left: 30px;
+  }
+}
+@media (max-width: 480px) {
+  .Leaders-card {
+    width: 100%; 
+  }
+}
+@media (max-width: 1200px) {
+  .leadership-container {
+    padding: 50px 40px;
+  }
+
+  .studentleader-section h1 {
+    font-size: 50px;
+  }
+
+  .studentleader-section p {
+    font-size: 22px;
+  }
+
+  .Leader-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .Leader-cards .Leaders-card:nth-child(1),
+  .Leader-cards .Leaders-card:nth-child(2) {
+    grid-column: span 1;
+  }
+
+  .HouseLeader-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 992px) {
+  .leadership-container {
+    flex-direction: column;
+    padding: 50px 30px;
+  }
+
+  .studentleader-section {
+    width: 80%;
+  }
+
+  .student-sidebar {
+    width: 100%;
+    justify-content: center;
+    margin-top: 50px;
+  }
+
+  .sidebar-box {
+    max-width: 500px;
+  }
+
+  .HouseLeadership-section {
+    padding: 50px 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .Leaders-header {
+    height: 250px;
+  }
+
+  .Leaders-header h4 {
+    font-size: 22px;
+  }
+
+  .studentleader-section h1 {
+    font-size: 40px;
+  }
+
+  .studentleader-section p {
+    font-size: 18px;
+    margin-bottom: 40px;
+  }
+
+  .Leader-cards {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .Leaders-card {
+    height: auto;
+    padding: 20px 15px;
+  }
+
+  .leader-img img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .HouseLeadership-section h1 {
+    font-size: 30px;
+  }
+
+  .HouseLeader-cards {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .HouseLeader-card {
+    height: auto;
+    padding: 30px 15px;
+  }
+
+  .house-leader-img img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .sidebar-title {
+    font-size: 22px;
+  }
+
+  .sidebar-box ul li {
+    font-size: 18px;
+    padding: 18px 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .leadership-container {
+    padding: 40px 15px;
+  }
+
+  .HouseLeadership-section {
+    padding: 40px 15px;
+  }
+
+  .studentleader-section h1 {
+    font-size: 32px;
+  }
+
+  .studentleader-section p {
+    font-size: 16px;
+  }
+
+  .Leaders-card h2 {
+    font-size: 20px;
+  }
+
+  .Leaders-card p {
+    font-size: 16px;
+  }
+}
