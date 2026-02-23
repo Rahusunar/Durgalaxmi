@@ -34,7 +34,7 @@ function Achivers() {
     </div>
   
 </div>
-    <a className='a' href="">See More ></a>
+    <a className='a' href="">See More {">"}</a>
   </div>
    
     

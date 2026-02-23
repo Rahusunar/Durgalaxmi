@@ -1,5 +1,6 @@
 import React from "react";
-import "../Studentslife/css/Leadership.css";
+import "../Studentslife/css/leadership.css";
+
 import Navbar from "../Home/Navbar";
 import Footer from "../Home/Footer";
 

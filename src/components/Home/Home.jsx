@@ -15,7 +15,7 @@ function Home() {
     
     <Navbar/>
     <Hero/>
-  
+    <HeroBottom/>
     <Introduction/>
     <Notice/>
     <Facilities/>

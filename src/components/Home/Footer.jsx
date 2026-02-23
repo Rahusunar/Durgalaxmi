@@ -1,4 +1,112 @@
 
+// import '../Style/HomePage/Footer.css'
+// import {
+//   FaFacebookF,
+//   FaInstagram,
+//   FaYoutube,
+//   FaPhoneAlt,
+//   FaEnvelope,
+//   FaMapMarkerAlt,
+// } from "react-icons/fa";
+// import { LinkPreview } from '../ui/link-preview';
+// const Footer = () => {
+//   return (
+//     <footer className="footer">
+//       <div className="footer-container">
+
+//         <div className="footer-about">
+//           <img
+//             src="/src/assets/images/logo2.png"
+//             alt="School Logo"
+//             className="footer-logo"
+//           />
+//           <p>
+//             Established to deliver quality education, Durgalaxmi Model
+//             Secondary School is recognized for academic discipline and
+//             consistent performance.
+//           </p>
+
+//           <div className="footer-social">
+//             <FaFacebookF />
+//             <FaInstagram />
+//             <FaYoutube />
+//           </div>
+//         </div>
+
+//         {/* Quick Links */}
+//         <div className="footer-links">
+//           <h3>Quick Links</h3>
+//           <ul>
+//             <li>Home</li>
+//             <li>About</li>
+//             <li>Academics</li>
+//             <li>Gallery</li>
+//             <li>Scholarships</li>
+//             <li>Board Toppers</li>
+//           </ul>
+//         </div>
+
+//         {/* Resources */}
+//         <div className="footer-links">
+//           <h3>Resources</h3>
+//           <ul>
+//             <li>Notice</li>
+//             <li>Calender</li>
+//             <li>Publication</li>
+//             <li>News</li>
+//             <li>Download Center</li>
+//             <li>Bus Routes</li>
+//           </ul>
+//         </div>
+
+//         {/* Contact */}
+//         <div className="footer-contact">
+//           <h3>Contact Us</h3>
+//           <p>
+//             <FaPhoneAlt /> +977 1234567890
+//           </p>
+//           <p>
+//             <FaEnvelope /> durgalaxmi2030@gmail.com.np
+//           </p>
+//           <p>
+//             <FaMapMarkerAlt /> Godawari-02, Attariya, Kailali
+//           </p>
+//         </div>
+//       </div>
+
+//       {/* Bottom Bar */}
+//       <div className="footer-powered-mobile">
+//         <div className="powered-left">
+//           <h4>Powered By</h4>
+//           <img src="/src/assets/images/websaathy.png" alt="WebSaathy" className="powered-logo" />
+//         </div>
+
+//         <div className="powered-right">
+//           <img src="/src/assets/images/Qr.png" alt="QR Code" className="powered-qr" />
+//         </div>
+//       </div>
+//       <div className="footer-bottom">
+//         <p>
+//           © Copyright 2082 Durgalaxmi Model Secondary School | All Rights
+//           Reserved
+//         </p>
+//         <div className="made">
+//           <p>Made By :- <a href="https://websaathy.com/">
+//             <LinkPreview url="https://websaathy.com" className="font-bold">
+//           websaathy
+//         </LinkPreview>{" "}
+//           </a> </p>
+//         </div>
+//       </div>
+
+//     </footer>
+//   );
+// };
+
+// export default Footer;
+
+
+
 import '../Style/HomePage/Footer.css'
 import {
   FaFacebookF,
@@ -9,6 +117,7 @@ import {
   FaMapMarkerAlt,
 } from "react-icons/fa";
 import { LinkPreview } from '../ui/link-preview';
+
 const Footer = () => {
   return (
     <footer className="footer">
@@ -75,30 +184,36 @@ const Footer = () => {
       </div>
 
       {/* Bottom Bar */}
-      <div class="footer-powered-mobile">
-        <div class="powered-left">
+      <div className="footer-powered-mobile">
+        <div className="powered-left">
           <h4>Powered By</h4>
-          <img src="/src/assets/images/websaathy.png" alt="WebSaathy" class="powered-logo" />
+          <img src="/src/assets/images/websaathy.png" alt="WebSaathy" className="powered-logo" />
         </div>
 
-        <div class="powered-right">
-          <img src="/src/assets/images/Qr.png" alt="QR Code" class="powered-qr" />
+        <div className="powered-right">
+          <img src="/src/assets/images/Qr.png" alt="QR Code" className="powered-qr" />
         </div>
       </div>
+
       <div className="footer-bottom">
         <p>
           © Copyright 2082 Durgalaxmi Model Secondary School | All Rights
           Reserved
         </p>
         <div className="made">
-          <p>Made By :- <a href="https://websaathy.com/">
-            <LinkPreview url="https://websaathy.com" className="font-bold">
-          websaathy
-        </LinkPreview>{" "}
-          </a> </p>
+          <p>
+            Made By :-{" "}
+            <a
+              href="https://websaathy.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-bold"
+            >
+              websaathy
+            </a>
+          </p>
         </div>
       </div>
-
     </footer>
   );
 };
