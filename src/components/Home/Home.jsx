@@ -8,7 +8,7 @@ import Notice from './Notice'
 import Facilities from './Facilities'
 import Achivers from './Achivers'
 import Footer from './Footer'
-import Testinomials from './testinomials'
+import Testinomials from './Testinomials'
 function Home() {
   return (
     <>

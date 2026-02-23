@@ -19,13 +19,13 @@ function Introduction_Overview() {
 
         
         <div className="top">
-            <span>About > Introduction</span>
+            <span>{"About > Introduction"}</span>
             <img src={about} alt="" />
 
         </div>
         <div className="container">
         <div className="bottom">
-            <div className="img">
+            <div className="Image">
                 <img src={intro} alt="" />
             </div>
             <div className="text">
