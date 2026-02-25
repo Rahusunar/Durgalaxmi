@@ -1,23 +1,24 @@
 import React, { useEffect, useState } from "react";
+import cardImg from "../../assets/images/card.png";
 
 const slidesData = [
   {
     id: 1,
     title: "Primary Level",
     desc: "We nurture knowledgeable, skilled, and value-driven learners.",
-    img: "src/assets/images/card.png",
+    img: cardImg,
   },
   {
     id: 2,
     title: "Lower Secondary Level",
     desc: "We nurture knowledgeable, skilled, and value-driven learners.",
-    img: "src/assets/images/card.png",
+    img: cardImg,
   },
   {
     id: 3,
     title: "Higher Secondary Level",
     desc: "We nurture knowledgeable, skilled, and value-driven learners.",
-    img: "src/assets/images/card.png",
+    img: cardImg,
   }
 ];
 
