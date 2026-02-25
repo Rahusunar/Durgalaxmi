@@ -1,7 +1,8 @@
-
+/* 
 .facilities-section {
+  margin: 3.5rem 3rem;
   padding:0 60px ;
-   text-align: center;
+  text-align: center;
   font-family: 'McLaren';
   margin-bottom: 40px;
   
@@ -31,20 +32,22 @@ span {
 .facilities-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 2rem;
+  gap: 1rem;
+ 
   /* background-color: #0059FF; */
-  max-width: 1100px;
-  margin: 2.5rem auto 0 auto;
+  /* max-width: 1100px;
+  margin: 2rem 0rem;
 }
 
 
 .facility-card {
   height: 4.5rem;
+  width: 300px;
   background-color: #e0f2fe;
   /* border-radius: 0.75rem; */
-  display: flex;
+  /* display: flex;
   align-items: center;
-  padding: 0 1rem;
+  padding: 0 2rem;
   margin-bottom: 20px;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
   transition: transform 0.3s, box-shadow 0.3s;
@@ -59,14 +62,15 @@ span {
 
 .facility-icon {
   font-size: 2.5rem;
-  color: #374151;
+  color: #000000;
 }
 
 .facility-text {
   font-weight: 500;
-  color: #374151;
+  font-family: 'Nunito', sans-serif;
+  color: #000000;
   
-  font-size: 1.3rem;
+  font-size: 1.5rem;
 }
 
 .read-more-btn {
@@ -85,4 +89,208 @@ span {
 .read-more-btn:hover {
   background-color: #1d4ed8;
   transform: translateY(-2px);
+}  */
+
+
+/* Responsive facilities styles with smooth hover and pointer cursors */
+
+/* Container */
+.facilities-section {
+  margin: 5.5rem 3rem;
+  padding: 4rem 60px;
+  padding-bottom: 5rem;
+  text-align: center;
+  font-family: 'McLaren', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin-bottom: 40px;
+  box-sizing: border-box;
+}
+
+/* Heading & description */
+.facilities-section h2 {
+  font-size: clamp(1.8rem, 2.6vw, 3rem);
+  font-weight: 900;
+  text-align: left;
+  color: #4b5563;
+  margin-bottom: 0.5rem;
+  line-height: 1.05;
+}
+
+.facilities-section p.description {
+  margin-top: 0.75rem;
+  font-size: clamp(0.95rem, 1.6vw, 1.25rem);
+  line-height: 1.35;
+  text-align: left;
+  letter-spacing: 0.09ch;
+  color: #6b7280;
+}
+
+/* accent */
+.facilities-section span {
+  color: #4877CE;
+}
+
+/* Grid */
+.facilities-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  max-width: 1100px;
+  margin: 2rem 4rem;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 0 0.5rem;
+}
+
+/* Card */
+.facility-card {
+  height: 4.5rem;
+  width: 300px;               /* keep the same fixed card width on desktop as requested */
+  max-width: 100%;
+  background-color: #e0f2fe;
+  display: flex;
+  align-items: center;
+  
+  padding: 0 1.5rem;         /* reduced inner padding to keep content centered within 300px */
+  margin-bottom: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  transition: transform 300ms cubic-bezier(.2,.9,.2,1), box-shadow 300ms ease, background-color 300ms ease;
+  gap: 20px;
+  border-radius: 10px;
+  cursor: pointer;            /* make card clickable look */
+  user-select: none;
+  overflow: hidden;
+}
+
+/* Hover/Focus animations */
+.facility-card:hover,
+.facility-card:focus-within {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+  background-color: #d8eeff;
+  outline: none;
+}
+
+/* subtle icon motion */
+.facility-card .facility-icon {
+  font-size: 2.5rem;
+  color: #000000;
+  transition: transform 300ms ease, color 300ms ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* icon pops on hover */
+.facility-card:hover .facility-icon,
+.facility-card:focus-within .facility-icon {
+  transform: translateY(-3px) rotate(-4deg) scale(1.05);
+  color: #0b63d8;
+}
+
+/* Text */
+.facility-text {
+  font-weight: 500;
+  font-family: 'Nunito', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #000000;
+  font-size: clamp(1rem, 1.6vw, 1.5rem);
+  line-height: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* read more button */
+.read-more-btn {
+  padding: 7px 15px;
+  background-color: #2563eb;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: background-color 200ms ease, transform 160ms ease, box-shadow 200ms ease;
+  border-radius: 8px;
+}
+
+/* read more hover */
+.read-more-btn:hover,
+.read-more-btn:focus {
+  background-color: #1d4ed8;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.10);
+  outline: none;
+}
+
+/* Make entire card keyboard accessible if using <div> — recommend an inner <button> or <a> for real links:
+   .facility-card[tabindex="0"] { outline: auto 2px rgba(11,99,216,0.25); } */
+
+/* Responsive breakpoints (preserve layout style but adapt for smaller screens) */
+@media (max-width: 1100px) {
+  .facilities-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+}
+
+@media (max-width: 850px) {
+  .facilities-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .facility-card {
+    height: auto;            /* allow auto height on smaller screens */
+    padding: 0.75rem 1rem;
+    width: 100%;
+  }
+
+  .facility-card .facility-icon {
+    font-size: 2rem;
+  }
+
+  .facility-text {
+    font-size: clamp(0.95rem, 2vw, 1.1rem);
+  }
+}
+
+@media (max-width: 480px) {
+  .facilities-section {
+    margin: 2rem 1rem;
+    padding: 0 18px;
+  }
+
+  .facilities-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .facility-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 0.6rem 0.85rem;
+    width: 100%;
+    height: auto;
+  }
+
+  .facility-text {
+    font-size: 1rem;
+  }
+
+  .read-more-btn {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+}
+
+/* Accessibility: respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .facility-card,
+  .facility-card .facility-icon,
+  .read-more-btn {
+    transition: none !important;
+    transform: none !important;
+  }
 }

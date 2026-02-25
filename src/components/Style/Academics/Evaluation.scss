@@ -1,0 +1,41 @@
+.EvaluationContainer{
+    margin: 2rem 3rem;
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-direction: column;
+    font-family: 'Nunito', sans-serif;
+    p{
+        font-size: 1rem;
+        font-weight: 400;
+    }
+    .first{
+        font-size: 1.5rem;
+        font-weight: 600;
+       
+    }
+    .second{
+        margin: 1rem 6rem;
+    }
+    .third{
+        
+        margin: 1rem 6rem;
+
+    }
+    .fourth{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 2rem;
+        margin: 1rem 6rem;
+        button{
+            background-color: #0059FF;
+            padding: 0.5rem 3rem;
+            color: #FBF50E;
+            li{
+                color: white;
+            }
+        }
+    }
+}

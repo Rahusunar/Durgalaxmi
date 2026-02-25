@@ -34,10 +34,10 @@ function Navbar() {
                   <ul className={`dropdown ${about ? "show" : ""}`}>
 
                   <li><Link to={"/about/Introduction/Overview/"} data={AboutsData.aboutData.intro}>{t("navbar.Introduction/Overview")}</Link></li>
-                  <li><Link>{t("navbar.Principal's Message")}</Link></li>
-                  <li><Link>{t("navbar.Chairperson's Message")}</Link></li>
+                  <li><Link to={'/about/PrinciplesMessage'}>{t("navbar.Principal's Message")}</Link></li>
+                  <li><Link to={'/about/ChairPersonMessage'}>{t("navbar.Chairperson's Message")}</Link></li>
                   <li><Link>{t("navbar.Vision, Mission & Values")}</Link></li>
-                  <li><Link>{t("navbar.Our Team")}</Link></li>
+                  <li><Link to={'/about/OurTeam'}>{t("navbar.Our Team")}</Link></li>
                   <li><Link>{t("navbar.History of Durgalaxmi")}</Link></li>
 
                   </ul>
@@ -51,7 +51,7 @@ function Navbar() {
                   <li><Link to={"/Academics/AcademicsProgram"}>{t("navbar.Academic Programs")}</Link></li>
                   <li><Link to={"/Academics/LearningResources"}>{t("navbar.Learning Resources")}</Link></li>
                   <li><Link to={"/Academics/ScholarshipsProgram"}>{t("navbar.Scholarships Programs")}</Link></li>
-                  <li><Link>{t("navbar.Evaluation & Grading")}</Link></li>
+                  <li><Link to={'/Academics/EvalutaionGrading'}>{t("navbar.Evaluation & Grading")}</Link></li>
                   
 
                   </ul>
@@ -86,10 +86,10 @@ function Navbar() {
                   <h2>{t("navbar.Achievements")} +</h2>
                   <ul className={`dropdown ${Achievements ? "show" : ""}`}>
 
-                  <li><Link to={'/Achievements/BoardToppers'}>{t("navbar.Board Toppers")}</Link></li>
-                  <li><Link to={'/Achievements/Trophies'}>{t("navbar.Trophies")}</Link></li>
+                  <li><Link to={'/Achievements/Boardtoppers'}>{t("navbar.Board Toppers")}</Link></li>
+                  <li><Link to={'/Achievements/TrophiesCollection'}>{t("navbar.Trophies")}</Link></li>
                   <li><Link to={'/Achievements/AwardsAndRecognitions'}>{t("navbar.Awards and Recognitions")}</Link></li>
-                  <li><Link to={'/Achievements/AlumniSuccess'}>{t("navbar.Alumni Success")}</Link></li>
+                  <li><Link to={'/Achievements/Alumni'}>{t("navbar.Alumni Success")}</Link></li>
                   
                   
 
@@ -101,9 +101,9 @@ function Navbar() {
                   <h2>{t("navbar.Publications")}+</h2>
                    <ul className={`dropdown ${Publication ? "show" : ""}`}>
 
-                  <li><Link to={'/Publications/SchoolPublications'}>{t("navbar.School Publications")}</Link></li>
-                  <li><Link to={'/Publications/TeacherPublications'}>{t("navbar.Teachers' Publications")}</Link></li>
-                  <li><Link to={'/Publications/StudentPublications'}>{t("navbar.Students' Publications")}</Link></li>
+                  <li><Link to={'/Publications/Schoolpublication'}>{t("navbar.School Publications")}</Link></li>
+                  <li><Link to={'/Publications/Teacherpublication'}>{t("navbar.Teachers' Publications")}</Link></li>
+                  <li><Link to={'/Publications/Studentpublication'}>{t("navbar.Students' Publications")}</Link></li>
                   
                   
                   

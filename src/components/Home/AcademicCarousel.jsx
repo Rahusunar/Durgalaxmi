@@ -111,24 +111,35 @@ export default function AcademicCarousel() {
 
       <style>{`
         .academic-carousel {
-          padding: 60px 20px;
+          padding: 0px 1.8rem;
+          margin-bottom: 2rem;
           font-family: 'Nunito', sans-serif;
         }
 
         .container {
-          max-width: 1300px;
-          margin: auto;
+          max-width: 1500px;
+         
+          
+          
         }
 
         .ac-head h2 {
           font-size: 44px;
           margin-bottom: 10px;
+          padding: 0rem 3.7rem;
+          
+          font-weight: 700;
+          color:#404040;
+          font-family: 'Nunito', sans-serif;
         }
 
         .ac-head p {
           color: #666;
-          max-width: 900px;
+          padding: 0rem 3.7rem;
           line-height: 1.6;
+          font-family: 'Nunito', sans-serif;
+          font-size: 18px;
+          width: 100%;
         }
 
         .slider-wrap {
@@ -161,14 +172,14 @@ export default function AcademicCarousel() {
 
         .track {
           display: flex;
-          gap: 10px;
+          gap: 0px;
           transition: transform 0.5s ease;
         }
 
         .card {
           position: relative;
-          height: 420px;
-          width: 100%;
+          height: 400px!important;
+          width: 95%;
           border-radius: 14px;
           overflow: hidden;
           box-shadow: 0 10px 30px rgba(0,0,0,0.08);

@@ -46,6 +46,8 @@
 
 
 import React from 'react'
+import Navbar from '../Home/Navbar'
+import Footer from '../Home/Footer'
 
 function AcademicsProgram() {
   return (

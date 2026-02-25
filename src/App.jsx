@@ -20,9 +20,14 @@ import CommunityEngagement from './components/Studentslife/CommunityEngagement';
 import Boardtoppers from './components/Achivements/Boardtoppers';
 import Trophicscollection from './components/Achivements/Trophicscollection';
 import Alumni from './components/Achivements/Alumni';
+import Awards from './components/Achivements/Awards';
 import Schoolpublication from './components/Publications/Schoolpublication';
 import Teacherpublication from './components/Publications/Teacherpublication';
 import Studentpublication from './components/Publications/Studentpublication';
+import PrincipleMessage from './components/About/PrincipleMessage';
+import ChairPerson from './components/About/ChairPerson';
+import OurTeam from './components/About/OurTeam';
+import EvaluationGrading from './components/Academics/EvaluationGrading';
 
 function App() {
   return (
@@ -30,9 +35,13 @@ function App() {
       <Routes>
       <Route path="/" element={<Home />} />
       <Route path="about/Introduction/Overview/"  element={<Introduction_Overview/>}/>
+      <Route path='/about/PrinciplesMessage'element={<PrincipleMessage/>} />
+      <Route path='/about/ChairPersonMessage' element={<ChairPerson/>} />
+      <Route path='/about/OurTeam' element={<OurTeam/>} />
       <Route path='Academics/AcademicsProgram' element={<AcademicsProgram/>}/>
       <Route path='Academics/LearningResources' element={<LearningResources/>}/>
       <Route path='Academics/ScholarshipsProgram' element={<ScholarshipsPrograms/>}/>
+      <Route path='/Academics/EvalutaionGrading' element={<EvaluationGrading/>}/>
       <Route path='/Notices' element={<Notices/>}/>
       <Route path='/NewsAndEvents' element={<NewsAndEvents/>}/>
       <Route path='/Gallery' element={<Gallery/>}/>
@@ -42,12 +51,13 @@ function App() {
       <Route path='/StudentLife/Leadership' element={<Leadership/>}/>
       <Route path='/StudentLife/Facilities' element={<Facilities />} />
       <Route path='/StudentLife/CommunityEngagement' element={<CommunityEngagement />} />
-      <Route path='/Achivements/Boardtoppers' element={<Boardtoppers />} />
-      <Route path='/Achivements/Trophicscollection' element={<Trophicscollection />} />
-      <Route path='/Achivements/Alumni' element={<Alumni />} />
+      <Route path='/Achievements/Boardtoppers' element={<Boardtoppers />} />
+      <Route path='/Achievements/TrophiesCollection' element={<Trophicscollection />} />
+      <Route path='/Achievements/AwardsAndRecognitions' element={<Awards/>} />
+      <Route path='/Achievements/Alumni' element={<Alumni />} />
       <Route path='/Publications/Schoolpublication' element={<Schoolpublication />} />
       <Route path='/Publications/Teacherpublication' element={<Teacherpublication />} />
-      <Route path='/Publication/Studentpublication' element={<Studentpublication />}/>
+      <Route path='/Publications/Studentpublication' element={<Studentpublication />}/>
       {/* <Route path='/StudentLife/' */}
      
     </Routes>

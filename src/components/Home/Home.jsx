@@ -9,6 +9,7 @@ import Facilities from './Facilities'
 import Achivers from './Achivers'
 import Footer from './Footer'
 import Testinomials from './Testinomials'
+import Gallery from './Gallery'
 function Home() {
   return (
     <>
@@ -20,6 +21,7 @@ function Home() {
     <Notice/>
     <Facilities/>
     <Achivers/>
+    <Gallery/>
     <Testinomials/>
     <Footer/>
 

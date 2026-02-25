@@ -2,6 +2,7 @@ import { FaBus, FaBook } from "react-icons/fa";
 import { GiChemicalDrop, GiMicroscope } from "react-icons/gi";
 import { MdComputer, MdSmartScreen } from "react-icons/md";
 import { TbAtom } from "react-icons/tb";
+import { FaBasketballBall } from "react-icons/fa";
 import "../Style/HomePage/facilities.css";
 function Facilities() {
   const items = [
@@ -12,7 +13,7 @@ function Facilities() {
     { icon: <GiMicroscope />, text: "Biology Lab", color: "#F8A5F2" },
     { icon: <FaBook />, text: "Library", color: "#A5E2F8" },
     { icon: <MdSmartScreen />, text: "Smartboards", color: "#A5E2F8" },
-    { icon: null, text: "", color: "#F8EBA5" },
+    { icon: <FaBasketballBall />, text: "Sports", color: "#F8EBA5" },
   ];
 
   return (

@@ -1,6 +1,7 @@
 main{
     width: 100%;
     font-family: Nunito;
+  
     .top{
         width: 100%;
         background-color: aqua;
@@ -110,4 +111,9 @@ main{
     }
         }
 
+}
+
+
+.container .bottom{
+    margin-top: 2rem;
 }
