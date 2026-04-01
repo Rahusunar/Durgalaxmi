@@ -5,7 +5,7 @@
 
 .publicationTeacher-header {
     height: 340px;
-    background: url("/src/assets/images/schoolbg.png") no-repeat center center/cover;
+    background: url("../../../assets/images/schoolbg.png") no-repeat center center/cover;
     display: flex;
     justify-content: center;
     align-items: center;

@@ -1,6 +1,7 @@
 
 import "../Style/HomePage/notice.css";
 import { useState } from "react";
+import imgs from "../../assets/images/notice.jpg"
 const notices = [
   {
     day: "29",
@@ -29,26 +30,25 @@ const events = [
     date: "29 Dec 2025",
     title: "Winner of the Durgalaxmi School Running Shield Competition",
     author: "Ashish",
-    img: "/src/assets/images/notice.jpg",
+    img: imgs,
   },
   {
     date: "10 Jan 2026",
     title: "Annual Sports Week Program Successfully Completed",
     author: "Durgalaxmi Team",
-      img: "/src/assets/images/notice.jpg",
+      img: imgs,
   },
   {
     date: "18 Feb 2026",
     title: "New Computer Lab Setup for Grade 9-12 Students",
     author: "Admin",
-    img: "/src/assets/images/notice.jpg",
-
+    img: imgs,
   },
    {
     date: "18 Feb 2026",
     title: "New Computer Lab Setup for Grade 9-12 Students",
     author: "Admin",
-         img: "/src/assets/images/notice.jpg",
+    img: imgs,
   },
 ];
 

@@ -48,7 +48,7 @@
 
 import React, { useRef } from "react";
 import "../Style/HomePage/achiver.css"
-
+import imgs from "../../assets/images/achiver.png"
 /**
  * SuccessStories
  * - Responsive, performant component that matches the provided design.
@@ -66,10 +66,10 @@ export default function SuccessStories() {
 
   // Replace these with your real image URLs (preferably optimized / webp).
   const images = [
-    { src: "/src/assets/images/achiver.png", name: "PARAS KHADKA", subtitle: "SEE Outstanding Achiever", gpa: "4.00 GPA (2081)" },
-    { src: "/src/assets/images/achiver.png", name: "PARAS KHADKA", subtitle: "SEE Outstanding Achiever", gpa: "4.00 GPA (2081)" },
-    { src: "/src/assets/images/achiver.png", name: "PARAS KHADKA", subtitle: "SEE Outstanding Achiever", gpa: "4.00 GPA (2081)" },
-    { src: "/src/assets/images/achiver.png", name: "PARAS KHADKA", subtitle: "SEE Outstanding Achiever", gpa: "4.00 GPA (2081)" },
+    { src: imgs, name: "PARAS KHADKA", subtitle: "SEE Outstanding Achiever", gpa: "4.00 GPA (2081)" },
+    { src: imgs, name: "PARAS KHADKA", subtitle: "SEE Outstanding Achiever", gpa: "4.00 GPA (2081)" },
+    { src: imgs, name: "PARAS KHADKA", subtitle: "SEE Outstanding Achiever", gpa: "4.00 GPA (2081)" },
+    { src: imgs, name: "PARAS KHADKA", subtitle: "SEE Outstanding Achiever", gpa: "4.00 GPA (2081)" },
   ];
 
   // Optional small helper to smoothly scroll one card width on arrow click (keeps JS minimal)

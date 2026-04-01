@@ -117,7 +117,9 @@ import {
   FaMapMarkerAlt,
 } from "react-icons/fa";
 import { LinkPreview } from '../ui/link-preview';
-
+import logo2 from '../../assets/images/logo2.png'
+import websaathy from '../../assets/images/websaathy.png'
+import Qr from '../../assets/images/Qr.png'
 const Footer = () => {
   return (
     <footer className="footer">
@@ -125,7 +127,7 @@ const Footer = () => {
 
         <div className="footer-about">
           <img
-            src="/src/assets/images/logo2.png"
+            src={logo2}
             alt="School Logo"
             className="footer-logo"
           />
@@ -187,11 +189,11 @@ const Footer = () => {
       <div className="footer-powered-mobile">
         <div className="powered-left">
           <h4>Powered By</h4>
-          <img src="/src/assets/images/websaathy.png" alt="WebSaathy" className="powered-logo" />
+          <img src={websaathy} alt="WebSaathy" className="powered-logo" />
         </div>
 
         <div className="powered-right">
-          <img src="/src/assets/images/Qr.png" alt="QR Code" className="powered-qr" />
+          <img src={Qr} alt="QR Code" className="powered-qr" />
         </div>
       </div>
 
