@@ -12,6 +12,31 @@
   position: relative;
 }
 
+.Academic-box ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.Academic-box li {
+  margin-bottom: 10px;
+}
+
+.Academic-box button {
+  width: 100%;
+  background: none;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  padding: 8px 10px;
+  font-size: 16px;
+}
+
+.Academic-box button.active-year {
+  font-weight: bold;
+  color: #007bff;
+}
+
 .Academic-header::before {
   content: "";
   position: absolute;
@@ -66,18 +91,63 @@
 
 .Academic-cards {
   display: grid;
-    flex-direction: column;
+  text-align: center;
+ 
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
-  margin-top: -15%;
+  margin-top: 5%;
   /* background-color: #0d6efd; */
 }
+h1{
+  padding: 0px!important;
+}
+.Academic-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
 
+  padding: 15px;
+  border-radius: 12px;
+  background: #fff;
+
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+/* Hover Effect */
+.Academic-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
 .Academic-card {
   text-align: center;
-  gap: 20px;
+  gap: 1rem;
   z-index: 0;
   
+}
+
+.Academic-card:hover img {
+  transform: scale(1.1);
+}
+
+/* Glow Overlay Effect */
+.Academic-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(13, 110, 253, 0.15),
+    transparent
+  );
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.Academic-card:hover::before {
+  opacity: 1;
 }
 
 .img img {
@@ -86,6 +156,7 @@
   position: relative;
  left: 89%;
  bottom: 100px;
+  transition: transform 0.4s ease;
 }
 
 .Academic-card img {
@@ -93,11 +164,20 @@
   max-width: 240px;
   height: 220px;
   object-fit: cover;
+  transition: transform 0.4s ease;
 }
-
+/* .achievercard{
+  display: flex;
+  align-items: center;
+  
+  flex-direction: column;
+  width: 100%;
+  
+} */
 .Academic-card h3 {
   font-size: 18px;
   font-weight: 500;
+  text-align: center;
   margin-top: 12px;
   color: #444;
 }

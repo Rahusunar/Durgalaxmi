@@ -22,11 +22,11 @@ function UpperNav() {
             </div>
             
             <div className="right">
-                <p>Select Language</p>
+                <p>{t("UpNav.Select Language")}</p>
                 <div className="image">
                     <img  onClick={() => {
-    i18n.changeLanguage("np");
-    localStorage.setItem("lang", "np");
+    i18n.changeLanguage("ne");
+    localStorage.setItem("lang", "ne");
   }} src="/NavbarImg/NepalLogo.jpg" alt="nepal flag" />
                     <img onClick={() => {
     i18n.changeLanguage("en");

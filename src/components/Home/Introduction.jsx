@@ -3,6 +3,7 @@ import '../Style/HomePage/Introduction.scss'
 import { PointerHighlight } from "../ui/pointer-highlight";
 import {  FollowerPointerCard } from '../ui/following-pointer';
 import AcademicCarousel from './AcademicCarousel';
+import { Link } from 'react-router-dom';
 
 function ChooseUs() {
 
@@ -18,7 +19,7 @@ function ChooseUs() {
          
 </h2>
                 <p>Durga Laxmi Secondary School (est. 2030 BS) is a public community educational institution established to serve the growing academic needs of Attariya and the surrounding region. It currently offers classes from Nursery through Grade 12 and operates its pre-primary, basic, and secondary levels under a single administrative structure.</p>
-                <button><a href="/">Read More</a></button>
+                <button><Link to="/about/Introduction/Overview/">Read More</Link></button>
 
                
       {/* <div className="Academic">

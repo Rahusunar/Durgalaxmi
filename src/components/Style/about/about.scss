@@ -1,8 +1,7 @@
-aside{
-    position: relative;
-    top: 1.5rem;
-    font-family: Nunito;
-    margin: 0.8rem 2rem;
+.aside{
+    
+    font-family: 'Nunito',sans-serif;
+    margin: 2.8rem 2rem;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -12,7 +11,7 @@ aside{
     height: 388px;
 
     .top{
-        background-color: #0059FF;
+        background-color: #0059FF !important;
          border-radius: 0.3rem;
          width: 100%;
 
@@ -30,6 +29,9 @@ aside{
         ul{
             list-style: none;
             width: 100%;
+            li:hover{
+                background-color: #F6EA22;
+            }
             li{
                 text-decoration: none;
                  border-radius: 0.3rem;
@@ -54,8 +56,18 @@ aside{
     }
 }
 
+
+.Community-header {
+    height: 340px;
+    background: url("/src/assets/images/schoolbg.png") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+
+}
 @media (min-width: 768px){
-    aside{
+    .aside{
         
         position: relative;
         transform: translate(40%,-2%);

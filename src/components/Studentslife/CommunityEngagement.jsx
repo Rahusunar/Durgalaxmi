@@ -3,8 +3,9 @@ import "../Studentslife/css/community.css"
 import activityImg from "/src/assets/images/activityImg.jpg";
 import Navbar from '../Home/Navbar'
 import Footer from '../Home/Footer'
-
+import { useTranslation } from "react-i18next";
 function CommunityEngagement() {
+    const {i18n} = useTranslation();
     const CommunityData = [
         { title: "Cultural Programs", paragraph: "Celebrating diverse festivals and traditions", img: activityImg },
         { title: "Quizzes and Debates", paragraph: "Improving confidence and communication skills", img: activityImg },
@@ -41,9 +42,9 @@ function CommunityEngagement() {
               <div className="Community-cards">
                     {CommunityData.map((Community, index) => (
                         <div key={index} className="Community-card">
-                            <img src={Community.img} alt={Community.title} />
-                            <h3>{Community.title}</h3>
-                            <p className="cp">{Community.paragraph}</p>
+                            <img src={Community.img} alt={i18n.language ==='en'?Community.title_en:Community.title_ne} />
+                            <h3>{i18n.language ==='en'?Community.title_en:Community.title_ne}</h3>
+                            <p className="cp">{i18n.language ==='en'?Community.paragraph_en:Community.paragraph_ne}</p>
                         </div>
                         
                     ))}

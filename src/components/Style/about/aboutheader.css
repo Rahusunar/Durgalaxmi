@@ -1,0 +1,26 @@
+    
+.introduction-header {
+    height: 340px;
+    background: url("/src/assets/images/schoolbg.png") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.introduction-header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 14, 14, 0.7);
+    z-index: 1;
+}
+
+.introduction-header h4 {
+    position: relative;
+    z-index: 2;
+    color: rgb(160, 156, 156);
+    font-weight: 400;
+    font-size: 30px;
+    letter-spacing: 1px;
+}

@@ -1,22 +1,26 @@
 import React from 'react'
 import {Link} from 'react-router-dom'
 import '../Style/about/about.scss'
+import "../Style/about/aboutheader.css"
+import { useTranslation } from "react-i18next";
 function About() {
+    const { t, i18n } = useTranslation();
   return (
     <>
-    <aside>
+       
+    <aside className='aside'>
         <div className="top">
-            <h2>About Links</h2>
+            <h2>{t("About.About Links")}</h2>
 
         </div>
         <div className="below">
             <ul>
-                <li className="items"><Link>Introduction</Link></li>
-                <li className="items"><Link>Principal’s Message</Link></li>
-                <li className="items"><Link>Chairman’s Message</Link></li>
-                <li className="items"><Link>Vision, Mission & Values</Link></li>
-                <li className="items"><Link>Our Team</Link></li>
-                <li className="items"><Link>History of Durgalaxmi</Link></li>
+                <li className="items"><Link>{t("About.Links.Introduction")}</Link></li>
+                <li className="items"><Link>{t("About.Links.Principal’s Message")}</Link></li>
+                <li className="items"><Link>{t("About.Links.Chairman’s Message")}</Link></li>
+                <li className="items"><Link>{t("About.Links.Vision, Mission & Values")}</Link></li>
+                <li className="items"><Link>{t("About.Links.Our Team")}</Link></li>
+                <li className="items"><Link>{t("About.Links.History of Durgalaxmi")}</Link></li>
             </ul>
         </div>
     </aside>

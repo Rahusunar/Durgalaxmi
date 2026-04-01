@@ -80,11 +80,11 @@
   color: var(--text-white);
   line-height: 1;
 }
-span{
-  color: white!important;
-}
+
+
 .ss-heading-strong {
   display: inline-block;
+  color: white;
   font-weight: 800;
   margin-right: 0.45rem;
   font-family: "Nunito", "Segoe UI", system-ui;

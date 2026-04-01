@@ -2,9 +2,10 @@ main{
     width: 100%;
     font-family: Nunito;
   
+
     .top{
         width: 100%;
-        background-color: aqua;
+        
         display: block;
         position: relative;
         span{
@@ -60,16 +61,21 @@ main{
                 height: 193.7518768310547px;
                 width: 353px;
                 border-radius: 5px;
+                object-fit: cover;
             }
         }
     }
 }
 
 
-@media (min-width: 768px){
+@media (min-width: 1028px){
     main{
+    
+        
         width: 100%;
         .container{
+            font-family: 'Poppins',sans-serif;
+            margin-left: 3rem;
             display: flex;
         }
         .bottom{
@@ -103,9 +109,10 @@ main{
                align-items: flex-start;
                justify-content: center;
                 img{
-                    width: 665px;
-                    height: 365px;
+                    width: 700px;
+                    height: 390px;
                     border-radius: 5px;
+                    object-fit: cover;
                 }
             }
     }

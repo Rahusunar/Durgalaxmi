@@ -8,7 +8,10 @@ function Gallery() {
   return (
     <div>
         <Navbar/>
-        <Top title={'Latest Updates > Gallery'}/>
+         <div className="introduction-header">
+          <h4>Latest Updates &gt; Gallery </h4>
+        </div>
+        {/* <Top title={'Latest Updates > Gallery'}/> */}
          <div className={styles.container}>
       <div className={styles.header}>
         <h1>Captured Moments Lasts Forever</h1>

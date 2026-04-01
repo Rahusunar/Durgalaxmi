@@ -1,6 +1,7 @@
 import React from 'react'
 import Navbar from '../Home/Navbar'
 import Footer from '../Home/Footer'
+import "../Style/about/aboutheader.css"
 import about from "../../assets/About/about.png"
 import intro from "../../assets/About/intro.jpg"
 import "../Style/about/Introduction_Overview.scss"
@@ -19,8 +20,11 @@ function Introduction_Overview() {
 
         
         <div className="top">
-            <span>{"About > Introduction"}</span>
-            <img src={about} alt="" />
+              <div className="introduction-header">
+                <h4>About  &gt; Introduction </h4>
+            </div>
+            {/* <span>{"About > Introduction"}</span>
+            <img src={about} alt="" /> */}
 
         </div>
         <div className="container">

@@ -53,7 +53,8 @@ function AcademicsProgram() {
   return (
     <div>
         <Navbar/>
-         <div className={styles.container}>
+
+      <div className={styles.container}>
       <h1 className={styles.title}>Download Center</h1>
       <div className={styles.search}>
         <input type="text" placeholder="What you want?" className={styles.searchInput} />

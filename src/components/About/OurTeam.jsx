@@ -1,7 +1,7 @@
 import React from 'react'
 
 import "../Studentslife/css/leadership.css";
-
+import "../Style/about/aboutheader.css"
 import Navbar from "../Home/Navbar";
 import Footer from "../Home/Footer";
 function OurTeam() {
@@ -11,8 +11,8 @@ function OurTeam() {
       <div className="Leadership-section">
 
 
-        <div className="Leaders-header">
-          <h4>Student Life &gt; Leadership</h4>
+        <div className="introduction-header">
+          <h4>About &gt; Our Team </h4>
         </div>
 
         <div className="leadership-container">

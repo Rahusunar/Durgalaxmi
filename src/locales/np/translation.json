@@ -1,8 +1,34 @@
 { "UpNav":{
     "School Name": "श्री दुर्गालक्ष्मी नमुना माध्यमिक विद्यालय",
-    "Address":"गोदावरी-०२,अत्तरिया,कैलाली"
+    "Address":"गोदावरी-०२,अत्तरिया,कैलाली",
+    "Select Language":"भाषा छनौट"
 
 },
+  "About":{
+    "About Links":"लिङ्कहरूको बारेमा",
+    "Links":{
+      "Introduction":"परिचय",
+      "Principal’s Message":"प्रधानाध्यापकको सन्देश",
+      "Chairman’s Message":"अध्यक्षको सन्देश",
+      "Vision, Mission & Values":"दृष्टिकोण, लक्ष्य र मूल्यमान्यताहरू",
+      "Our Team":"हाम्रो टोली",
+      "History of Durgalaxmi":"दुर्गालक्ष्मीको इतिहास"
+
+    }
+  },
+
+  "Academic":{
+    "LearningResources":{
+      "DownloadCenter":"डाउनलोड केन्द्र",
+      "What you want?":"तपाईं के चाहनुहुन्छ?",
+      "Click to download":"डाउनलोड गर्न क्लिक गर्नुहोस्",
+      "Click to view":"हेर्न क्लिक गर्नुहोस्",
+      "Title":"शीर्षक",
+      "Class":"कक्षा",
+      "File":"फाइल"
+    }
+  },
+  
   "navbar": {
     "home": "गृहपृष्ठ",
     "about": "हाम्रो बारेमा",

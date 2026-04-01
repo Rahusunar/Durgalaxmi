@@ -83,7 +83,7 @@
     width: 352.1130676269531px!important;
     height: 242.7674102783203px!important;
 }
-.card{
+.cardss{
     min-height: 540px!important;
 }
 .card img, .small-card img, .bottom-card img {
@@ -124,7 +124,9 @@
   min-height: 240px;
   border-radius: 22px;
 }
-
+.ViewGalleryText{
+  color: rgba(13, 110, 215, 0.632);
+}
 /* hover lift + zoom */
 .card:hover, .small-card:hover, .bottom-card:hover {
   transform: translateY(-8px) scale(1.01);

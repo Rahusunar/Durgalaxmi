@@ -6,8 +6,13 @@ import trophis from "/src/assets/images/trophis.png"
 import trophis1 from "/src/assets/images/trophis1.jpg"
 import trophis2 from "/src/assets/images/trophis2.jpg"
 import trophis3 from "/src/assets/images/trophis3.jpg"
-
+import { useEffect } from 'react'
+import axios from 'axios'
+import { useState } from 'react'
+import { useTranslation } from "react-i18next";
+import config from "../../config";
 function Trophicscollection() {
+    const {i18n} = useTranslation(); 
     const TrophicsData = [
         { paragraph: "Runner Up Municipality Cricket Championship 2025", img: trophis },
         { paragraph: "Encouraging imagination and innovation", img: trophis1 },
@@ -25,12 +30,22 @@ function Trophicscollection() {
         { paragraph: "Winner of Rastrapati Running Shield Championship 2082", img: trophis3 },
 
     ];
+    const [Trophies, setTrophies] = useState([])
+    useEffect(() => {
+        
+      axios.get(`${config.BASE_URL}/achievements/Trophies/`).then((res)=>{
+        console.log(res.data)
+        setTrophies(res.data)
+
+      })
+    }, [])
+    
     return (
         <>
             <Navbar />
             <div className="Trophics-section">
 
-                <div className="Trophics-header">
+                <div className="introduction-header">
                     <h4>Achievements &gt; Trophies Collection</h4>
                 </div>
                 <div className="Trophics-content">
@@ -43,10 +58,10 @@ function Trophicscollection() {
                     </p>
 
                     <div className="Trophics-cards">
-                        {TrophicsData.map((Trophics, index) => (
+                        {Trophies.map((Trophics, index) => (
                             <div key={index} className="Trophics-card">
-                                <img src={Trophics.img} alt={Trophics.title} />
-                                <p className="cp">{Trophics.paragraph}</p>
+                                <img src={`${config.BASE_URL}${Trophics.image}`} alt={Trophics.title} />
+                                <p className="cp">{i18n.language ==='en'?Trophics. title_en:Trophics. title_ne}</p>
                             </div>
 
                         ))}

@@ -1,0 +1,55 @@
+.sidebar {
+  width: 100%;
+  max-width: 320px;
+}
+
+.card {
+  width: 100%;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+
+.header {
+  background: #1e5ed7;
+  color: white;
+  font-family: 'Nunito',sans-serif;
+  padding: 18px;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+}
+
+.menuItem {
+  padding: 18px;
+  border: none;
+  text-align: left;
+  background: #eeeeee;
+  font-size: 16px;
+  font-family: 'Poppins',sans-serif;
+  cursor: pointer;
+  border-top: 1px solid #dddddd;
+  transition: all 0.25s ease;
+}
+
+.menuItem:hover {
+  background: #e4e4e4;
+}
+
+.active {
+  background: #f4e21b;
+  font-weight: 600;
+}
+
+/* responsive */
+
+@media (max-width: 992px) {
+  .sidebar {
+    max-width: 100%;
+  }
+}

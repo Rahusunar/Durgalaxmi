@@ -10,7 +10,10 @@ function ScholarshipsPrograms() {
   return (
     <div>
         <Navbar/>
-        <Top title={'Latest Updates > Scholarships'} />
+        <div className="introduction-header">
+          <h4>Latest Updates &gt;Scholarships </h4>
+        </div>
+        {/* <Top title={'Latest Updates > Scholarships'} /> */}
          <div className={styles.container}>
       <h1>Our Scholarship Programs</h1>
       <p>Durgalaxmi Scholarship Program: Empowering Deserving Students to Succeed.</p>

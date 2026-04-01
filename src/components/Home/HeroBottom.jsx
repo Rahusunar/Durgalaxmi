@@ -5,7 +5,7 @@ function HeroBottom() {
     <div>
         <div className="Hero-bottom">
             <div className="left">
-                Notie
+                Notices
             </div>
             <div className="right">
                 <ul className="marquee">

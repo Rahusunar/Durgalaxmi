@@ -385,13 +385,13 @@ import "../Style/HomePage/Gallery.css";
 export default function GalleryExact() {
   const images = {
     left:
-      "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=1600&q=80&auto=format&fit=crop",
+      "Gallery/gallery1.jpg",
     topLeft:
-      "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=1600&q=80&auto=format&fit=crop",
+      "Gallery/gallery2.jpg",
     topRight:
-      "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=1000&q=80&auto=format&fit=crop",
+      "Gallery/gallery3.jpg",
     bottomRight:
-      "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=1000&q=80&auto=format&fit=crop",
+      "Gallery/gallery4.jpg",
   };
 
   const cursorRef = useRef(null);
@@ -563,7 +563,7 @@ export default function GalleryExact() {
 
       <div className="grid" role="list">
         {/* LEFT big */}
-        <div className="card left-card" role="listitem" tabIndex={0} aria-label="left large gallery photo">
+        <div className="card cardss left-card" role="listitem" tabIndex={0} aria-label="left large gallery photo">
           <img src={images.left} alt="Left large" />
         </div>
 
@@ -586,7 +586,7 @@ export default function GalleryExact() {
 
       <div className="view-row">
         <a href="#full-gallery" className="view-link" aria-label="View Full Gallery">
-          <span>View Full Gallery</span>
+          <span className="ViewGalleryText">View Full Gallery</span>
           <span className="view-btn" aria-hidden="true">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <path d="M5 12h14" stroke="#2b2b2b" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />

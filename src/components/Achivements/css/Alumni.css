@@ -3,6 +3,7 @@
     font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
+/* ================= HEADER ================= */
 .Alumni-header {
     height: 340px;
     background: url("/src/assets/images/schoolbg.png") no-repeat center center/cover;
@@ -10,6 +11,8 @@
     justify-content: center;
     align-items: center;
     position: relative;
+    text-align: center;
+    padding: 0 15px;
 }
 
 .Alumni-header::before {
@@ -29,29 +32,131 @@
     letter-spacing: 1px;
 }
 
-@media (max-width: 576px) {
-  .Alumni-header {
-    height: 240px;
-     z-index: 0;
-  }
-
-  .Alumni-header h4 {
-    font-size: 20px;
-  }
-
+/* ================= CONTAINER ================= */
+.Alumi {
+    margin: 1rem auto;
+    padding: 0 15px;
+    max-width: 1300px;
 }
-.Alumni-heading h1{
-    font-size: 40px;
+
+/* ================= HEADING ================= */
+.Alumni-heading h1 {
+    font-size: 3rem;
+    font-weight: 500;
+    font-family: 'Nunito', sans-serif;
+    line-height: 1.2;
 }
+
+.Alumni-heading h1 span {
+    color: #0059FF;
+}
+
+/* ================= PARAGRAPH ================= */
 .p {
-    margin-left: 100px;
     text-align: justify;
-    width: 70%;
-    line-height: 1.6;
-    margin-top: 20px;
-    color:#000000;
-    font-family: 'Poppins';
+    width: 100%;
+    max-width: 900px;
+    line-height: 1.7;
+    margin-top: 1.5rem;
+    color: #000;
+    font-family: 'Poppins', sans-serif;
     margin-bottom: 20px;
-    font-size: 18px;
-    align-items: center;
+    font-size: 1.2rem;
+}
+
+/* ================= CONTENT ================= */
+.Alumi .Alumni-content h3 {
+    font-size: 2rem;
+    font-weight: 500;
+    font-family: 'Nunito', sans-serif;
+    margin-bottom: 1rem;
+    margin-top: 4rem;
+}
+
+.Alumi .Alumni-content h3 span {
+    border-bottom: 3px solid #0059FF;
+}
+
+/* ================= SLIDER SECTION ================= */
+.AnimatedTestimonials {
+    margin-top: 4rem;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablets */
+@media (max-width: 992px) {
+
+    .Alumni-header {
+        height: 280px;
+    }
+
+    .Alumni-header h4 {
+        font-size: 24px;
+    }
+
+    .Alumni-heading h1 {
+        font-size: 2.3rem;
+    }
+
+    .p {
+        font-size: 1.1rem;
+    }
+
+    .Alumi .Alumni-content h3 {
+        font-size: 1.8rem;
+    }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+
+    .Alumni-header {
+        height: 220px;
+    }
+
+    .Alumni-header h4 {
+        font-size: 18px;
+        line-height: 1.4;
+    }
+
+    .Alumi {
+        padding: 0 12px;
+    }
+
+    .Alumni-heading h1 {
+        font-size: 1.8rem;
+        text-align: center;
+    }
+
+    .p {
+        font-size: 1rem;
+        text-align: justify;
+    }
+
+    .Alumi .Alumni-content h3 {
+        font-size: 1.5rem;
+        text-align: center;
+        margin-top: 2.5rem;
+    }
+
+    .AnimatedTestimonials {
+        margin-top: 2rem;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 400px) {
+
+    .Alumni-header h4 {
+        font-size: 16px;
+    }
+
+    .Alumni-heading h1 {
+        font-size: 1.5rem;
+    }
+
+    .p {
+        font-size: 0.95rem;
+    }
 }

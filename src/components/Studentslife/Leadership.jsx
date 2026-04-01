@@ -1,10 +1,38 @@
-import React from "react";
+import {useState,useEffect} from "react";
 import "../Studentslife/css/leadership.css";
 
 import Navbar from "../Home/Navbar";
 import Footer from "../Home/Footer";
-
+import api from '../api/axios';
+import { useTranslation } from "react-i18next";
 function Leadership() {
+  const {i18n} = useTranslation(); 
+  const [SchoolCap, setSchoolCap] = useState([])
+  const [HouseLeaders, setHouseLeaders] = useState([])
+  const [loading, setLoading] = useState(true);
+    useEffect(() => {
+    api.get("student_life/school-captains/")
+      .then((res) => {
+        setSchoolCap(res.data);
+        console.log(res.data);
+        setLoading(false);})
+      .catch((err) => {
+        console.error(err);
+        setLoading(false);
+    })
+    api.get("student_life/house-captains")
+      .then((res) => {
+        setHouseLeaders(res.data);
+        console.log(res.data);
+        setLoading(false);})
+      .catch((err) => {
+        console.error(err);
+        setLoading(false);
+    })
+
+
+     }, []);
+
   return (
     <>
       <Navbar />
@@ -25,8 +53,21 @@ function Leadership() {
             <p>Leadership, responsibility, and school spirit.</p>
 
             <div className="Leader-cards">
-
-              <div className="Leaders-card">
+              {SchoolCap.map((item,index)=>{
+                return(
+                  <>
+                  <div className="Leaders-card" key={index}>
+                    <div className="yellow-line"></div>
+                    <div className="leader-img">
+                      <img src={`${item.image}`} alt={item.name} />
+                    </div>
+                    <h2>{i18n.language ==='en'?item.name_en:item.name_ne}</h2>
+                    <p>{i18n.language ==='en'?item.position_en:item.position_ne}</p>
+                  </div>
+                  </>
+                )
+              })}
+              {/* <div className="Leaders-card">
                 <div className="yellow-line"></div>
                 <div className="leader-img">
                   <img
@@ -49,7 +90,7 @@ function Leadership() {
                 </div>
                 <h2>Leader Name</h2>
                 <p>Position</p>
-              </div>
+              </div> */}
 
             </div>
           </div>
@@ -74,7 +115,27 @@ function Leadership() {
 
         <div className="HouseLeadership-section">
           <h1>Clubs and House Leadership</h1>
+          {HouseLeaders.map((item,index)=>{
+            return(
+              <>
+                <div className="HouseLeader-card" key={index}>
+              <div className="house-yellow-line"></div>
 
+              <div className="house-leader-img">
+                <img
+                  src={item.image}
+                  alt="Leader"
+                />
+              </div>
+
+              <h2>{i18n.language ==='en'?item.captain_name_en:item.captain_name_ne}</h2>
+              <p>{i18n.language ==='en'?item.position_en:item.position_ne}</p>
+              <p className="club-name">{i18n.language ==='en'?item.Clubs_And_House_Name_en:item.Clubs_And_House_Name_ne}</p>
+            </div>
+
+              </>
+            )
+          })}
           <div className="HouseLeader-cards">
 
             <div className="HouseLeader-card">

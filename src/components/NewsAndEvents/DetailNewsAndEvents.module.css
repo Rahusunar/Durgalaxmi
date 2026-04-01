@@ -1,0 +1,75 @@
+
+/* ===================== NoticeDetail.module.css ===================== */
+/* Copy this CSS into NoticeDetail.module.css in the same folder */
+
+.pageWrap {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 32px;
+  align-items: start;
+  padding: 48px 64px;
+  max-width: 1400px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.content {
+  padding-right: 20px;
+}
+
+.articleCard {
+  background: transparent;
+}
+
+.hero {
+  width: 100%;
+  max-width: 680px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 2px;
+  box-shadow: 0 0 0 0 rgba(0,0,0,0.06);
+}
+
+.titless {
+  margin-top: 36px;
+  font-size: 30px;
+  line-height: 1.2;
+  font-weight: 700;
+  color: #222;
+  padding: 0px!important;
+}
+
+.meta {
+  margin-top: 18px;
+  color: #666;
+  font-size: 20px;
+  
+  
+  align-items: center;
+}
+
+.bodyText {
+  margin-top: 22px;
+  color: #444;
+  font-size: 17px;
+  line-height: 1.9;
+  max-width: 760px;
+}
+
+.right {
+  position: relative;
+}
+
+/* responsive */
+@media (max-width: 980px) {
+  .pageWrap {
+    grid-template-columns: 1fr;
+    padding: 32px;
+  }
+
+  .right {
+    order: 2;
+    margin-top: 32px;
+  }
+}
+

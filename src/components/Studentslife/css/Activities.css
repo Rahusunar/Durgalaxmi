@@ -47,7 +47,7 @@
 }
 
 .activities-content .highlight {
-    color: #007bff;
+    color: #007bff!important;
     font-size: 40px;
     font-weight: 450;
 }

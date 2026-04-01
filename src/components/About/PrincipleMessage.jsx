@@ -5,18 +5,23 @@ import about from "../../assets/About/about.png"
 import intro from "../../assets/About/Principle.jpg"
 import "../Style/about/Introduction_Overview.scss"
 import About from './About'
+import "../Style/about/aboutheader.css"
 import data from '../../data/about.json'
 function PrincipleMessage() {
   return (
- <>
+<>
     <Navbar/>
+
     <main>
     
 
         
         <div className="top">
-            <span>{"About > Introduction"}</span>
-            <img src={about} alt="" />
+             <div className="introduction-header">
+                <h4>About &gt; Principal Message </h4>
+            </div>
+            {/* <span>{"About > Introduction"}</span>
+            <img src={about} alt="" /> */}
 
         </div>
         <div className="container">

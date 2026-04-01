@@ -1,7 +1,32 @@
 { "UpNav":{
     "School Name": "Shree Durgalaxmi Model Secondary School",
-    "Address":"Godawari-02,Attariya,kailali"
+    "Address":"Godawari-02,Attariya,kailali",
+    "Select Language":"Select language"
 },
+  "About":{
+    "About Links":"About Links",
+    "Links":{
+      "Introduction":"Introduction",
+      "Principal’s Message":"Principal’s Message",
+      "Chairman’s Message":"Chairman’s Message",
+      "Vision, Mission & Values":"Vision, Mission & Values",
+      "Our Team":"Our Team",
+      "History of Durgalaxmi":"History of Durgalaxmi"
+
+    }
+   },
+  "Academic":{
+    "LearningResources":{
+      "DownloadCenter":"Download Center",
+      "What you want?":"What you want?",
+      "Click to download":"Click to download",
+      "Click to view":"Click to view",
+      "Title":"Title",
+      "Class":"Class",
+      "File":"File"
+    }
+  },
+ 
   "navbar": {
     "home": "Home",
     "about": "About",

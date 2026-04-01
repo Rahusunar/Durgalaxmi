@@ -1,8 +1,27 @@
-import React from 'react'
+import React, { useState, useEffect } from 'react'
 import "../Studentslife/css/sports.css"
 import Navbar from "../Home/Navbar";
 import Footer from "../Home/Footer";
+import api from '../api/axios';
+import { useTranslation } from "react-i18next";
 function Sports() {
+    const { i18n} = useTranslation();
+    const [Data, setData] = useState([])
+    const [Loading, setLoading] = useState(true)
+    
+    useEffect(() => {
+    api.get("student_life/sports-achievements/")
+      .then((res) => {
+        setData(res.data);
+         console.log(res.data);
+        setLoading(false);})
+      .catch((err) => {
+        console.error(err);
+        setLoading(false);
+      }) }, []);
+
+     if (Loading) return <p>Loading...</p>;
+
     return (
         <>
         <Navbar />
@@ -24,89 +43,28 @@ function Sports() {
             <div className="sports">
                 <h1 className='h1'>Recent <span className='highlight'>Sports Achivements</span></h1>
                 <div className="sports-cards">
-                    <div class="sports-card">
-                        <div class="sports-img">
-                            <img src="/src/assets/images/football.jpg" alt="Football Team" />
-                            <h2>Football Team - District<br />Championship 2025</h2>
+                    {Data.map((item,index)=>{
+                        return(
+                        <>   
+                            <div className="sports-card" key={index}>
+                        <div className="sports-img">
+                            <img src={`${item.image}`} alt={item.title} />
+                            <h2>{i18n.language ==='en'?item.title_en:item.title_ne}}</h2>
                         </div>
 
-                        <div class="sports-info">
+                        <div className="sports-info">
                             <p>
-                                Winners of the annual inter-school football tournament, held in March 2025.
+                                {i18n.language ==='en'?item.description_en:item.description_ne}
                             </p>
                         </div>
                     </div>
-                    <div class="sports-card">
-                        <div class="sports-img">
-                            <img src="/src/assets/images/activityImg.jpg" alt="Football Team" />
-                            <h2>Football Team - District<br />Championship 2025</h2>
-                        </div>
+                    </> 
 
-                        <div class="sports-info">
-                            <p>
-                                Winners of the annual inter-school football tournament, held in March 2025.
-                            </p>
-                        </div>
-                    </div>
-                     <div class="sports-card">
-                        <div class="sports-img">
-                            <img src="/src/assets/images/activityImg.jpg" alt="Football Team" />
-                            <h2>Football Team - District<br />Championship 2025</h2>
-                        </div>
-
-                        <div class="sports-info">
-                            <p>
-                                Winners of the annual inter-school football tournament, held in March 2025.
-                            </p>
-                        </div>
-                    </div>
-                     <div class="sports-card">
-                        <div class="sports-img">
-                            <img src="/src/assets/images/activityImg.jpg" alt="Football Team" />
-                            <h2>Football Team - District<br />Championship 2025</h2>
-                        </div>
-
-                        <div class="sports-info">
-                            <p>
-                                Winners of the annual inter-school football tournament, held in March 2025.
-                            </p>
-                        </div>
-                    </div> <div class="sports-card">
-                        <div class="sports-img">
-                            <img src="/src/assets/images/activityImg.jpg" alt="Football Team" />
-                            <h2>Football Team - District<br />Championship 2025</h2>
-                        </div>
-
-                        <div class="sports-info">
-                            <p>
-                                Winners of the annual inter-school football tournament, held in March 2025.
-                            </p>
-                        </div>
-                    </div> <div class="sports-card">
-                        <div class="sports-img">
-                            <img src="/src/assets/images/activityImg.jpg" alt="Football Team" />
-                            <h2>Football Team - District<br />Championship 2025</h2>
-                        </div>
-
-                        <div class="sports-info">
-                            <p>
-                                Winners of the annual inter-school football tournament, held in March 2025.
-                            </p>
-                        </div>
-                    </div>
-                     <div class="sports-card">
-                        <div class="sports-img">
-                            <img src="/src/assets/images/activityImg.jpg" alt="Football Team" />
-                            <h2>Football Team - District<br />Championship 2025</h2>
-                        </div>
-
-                        <div class="sports-info">
-                            <p>
-                                Winners of the annual inter-school football tournament, held in March 2025.
-                            </p>
-                        </div>
-                    </div> 
+                        )
+                    })}
+                
                  
+                     
                 </div>
             </div>
         </div>
