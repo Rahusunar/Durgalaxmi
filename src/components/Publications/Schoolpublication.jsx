@@ -34,7 +34,7 @@ function Schoolpublication() {
                 {SchoolPublication.map((item,index)=>(
                     <div className="publication-card" key={index}>
                     <div className="publication-img">
-                        <img src="/src/assets/images/publication.jpg" alt="publication" />
+                        <img src={`${config.BASE_URL}${item.image}`} alt="publication" />
                     </div>
 
                     <div className="publication-content">

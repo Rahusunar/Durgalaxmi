@@ -32,7 +32,7 @@ function Studentpublication() {
                       {Teacher.map((item,index)=>(
                     <div className="publicationStudent-card" key={index}>
                     <div className="publicationStudent-img">
-                        <img src="images/publication.jpg" alt="publication" />
+                        <img src={`${config.BASE_URL}${item.image}`} alt="publication" />
                     </div>
 
                     <div className="publicationStudent-content">

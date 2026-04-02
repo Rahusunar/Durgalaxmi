@@ -4,6 +4,7 @@ import { MdComputer, MdSmartScreen } from "react-icons/md";
 import { TbAtom } from "react-icons/tb";
 import { FaBasketballBall } from "react-icons/fa";
 import "../Style/HomePage/facilities.css";
+import { Link } from "lucide-react";
 function Facilities() {
   const items = [
     { icon: <FaBus />, text: "Transportation", color: "#A5C2F8" },
@@ -27,17 +28,23 @@ function Facilities() {
 
       <div className="facilities-grid">
         {items.map((item, index) => (
+         <>
+         <a href="StudentLife/Facilities">
           <div
             key={index}
             className="facility-card"
             style={{ backgroundColor: item.color }}
-          >
+          > 
             {item.icon && <div className="facility-icon">{item.icon}</div>}
             <p className="facility-text">{item.text}</p>
+         
           </div>
+        </a>
+        </>
+        
         ))}
       </div>
-      <a className="read-more-btn" href="/facilities">Read More &gt;&gt;</a>
+      <a className="read-more-btn" href="StudentLife/Facilities">Read More &gt;&gt;</a>
       {/* <button  className="read-more-btn">Read More &gt;&gt;</button> */}
     </section>
   );

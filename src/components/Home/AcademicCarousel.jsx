@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
 import cardImg from "../../assets/images/card.png";
+import { Link } from "lucide-react";
 
 const slidesData = [
   {
@@ -85,6 +86,7 @@ export default function AcademicCarousel() {
                       flex: `0 0 calc(100% / ${slidesToShow})`,
                     }}
                   >
+                  <a href="Academics/AcademicsProgram">
                     <div className="card">
                       <img src={slide.img} alt="" />
                       <div className="overlay" />
@@ -94,6 +96,7 @@ export default function AcademicCarousel() {
                       </div>
                       <div className="arrow">→</div>
                     </div>
+                  </a>
                   </div>
                 ))}
               </div>
@@ -256,7 +259,8 @@ export default function AcademicCarousel() {
 
         /* Mobile */
         @media (max-width: 640px) {
-          .ac-head h2 { font-size: 28px; }
+          .ac-head p { padding: 0rem 0rem; }
+          .ac-head h2 { font-size: 28px;padding: 0rem 0rem; }
           .nav-btn { display: none; }
           .card { height: 340px; }
         }

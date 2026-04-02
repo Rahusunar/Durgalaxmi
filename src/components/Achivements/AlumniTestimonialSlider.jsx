@@ -53,6 +53,7 @@ export default function AlumniTestimonialSlider({ slides = defaultSlides }) {
   return (
     <section className="dglx-alumni-slider" aria-label="Alumni testimonial slider">
       <style>{`
+        
         .dglx-alumni-slider {
           width: 100%;
           min-height: 100vh;
@@ -159,13 +160,13 @@ export default function AlumniTestimonialSlider({ slides = defaultSlides }) {
         .dglx-quote {
           margin: 0;
           color: #606060;
-          font-size: 27px;
-          line-height: 1.42;
+          font-size: 1rem;
+          line-height: 1.4;
           letter-spacing: 0.1px;
           text-align: left;
           max-width: 1210px;
           transition: opacity 260ms ease, transform 260ms ease;
-          font-weight: 400;
+          font-weight: 300;
         }
 
         .dglx-fade-in {
@@ -179,20 +180,22 @@ export default function AlumniTestimonialSlider({ slides = defaultSlides }) {
 
         .dglx-name {
           margin: 0;
-          font-size: 52px;
+          font-size: 1.6rem!important;
           line-height: 1.1;
-          color: #343434;
+          font-family:'Nunito',sans-serif;
+          color: #404040;
           font-weight: 600;
           letter-spacing: 0;
         }
 
         .dglx-batch {
           margin: 10px 0 0;
-          font-size: 26px;
+          font-size: 1.2rem;
           line-height: 1.25;
           color: #7a7a7a;
           font-style: italic;
           font-weight: 400;
+          font-family: 'Poppins', sans-serif;
         }
 
         .dglx-dots {
@@ -235,7 +238,7 @@ export default function AlumniTestimonialSlider({ slides = defaultSlides }) {
             padding-top: 165px;
           }
           .dglx-quote {
-            font-size: 22px;
+            font-size: 20px;
           }
           .dglx-name {
             font-size: 40px;

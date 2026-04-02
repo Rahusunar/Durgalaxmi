@@ -140,9 +140,11 @@ export default function SuccessStories() {
         </div>
 
         <div className="ss-see-more">
+          <a href="Achievements/Boardtoppers">
           <button className="ss-see-more-btn" aria-label="See more success stories">
             See More <span className="ss-arrow">➜</span>
           </button>
+          </a>
         </div>
       </div>
     </section>

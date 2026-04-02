@@ -6,7 +6,7 @@ import "../Studentslife/css/community.css"
 const facilities = [
   {
     title: "Smart Classrooms",
-    desc: "Interactive digital learning environment",
+    desc: "Interactive digital learning environment ",
     img: "https://picsum.photos/seed/smartclass/900/600",
   },
   {
@@ -21,7 +21,7 @@ const facilities = [
   },
   {
     title: "Library",
-    desc: "Quiet reading space with academic and reference materials",
+    desc: "Quiet lorem32 reading space with academic and reference materials",
     img: "https://picsum.photos/seed/library/900/600",
   },
   {
@@ -98,6 +98,7 @@ function FacilitiesShowcase() {
     <div className="facilitiesPage">
       <style>{`
         .facilitiesPage {
+         
           width: 100%;
           background: #ffffff;
           color: #1f2937;
@@ -158,6 +159,8 @@ function FacilitiesShowcase() {
           box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
           transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
           will-change: transform;
+          height: 365px;
+          
         }
 
         .facilitiesPage .card:hover {
@@ -168,7 +171,7 @@ function FacilitiesShowcase() {
 
         .facilitiesPage .imageWrap {
           position: relative;
-          height: 170px;
+          height: 65%;
           overflow: hidden;
           background: #e5e7eb;
         }
@@ -198,7 +201,7 @@ function FacilitiesShowcase() {
         }
 
         .facilitiesPage .cardBody {
-          padding: 14px 14px 16px;
+          padding: 2rem 1.5rem;
         }
 
         .facilitiesPage .cardTitle {
