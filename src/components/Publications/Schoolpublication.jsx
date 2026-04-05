@@ -9,7 +9,7 @@ import axios from "axios";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 import config from "../../config";
-import bgImage from "../../assets/images/schoolbg.png";
+import bgImage from "../../assets/images/Schoolbg.png";
 function Schoolpublication() {
   const { i18n } = useTranslation();
   const [SchoolPublication, setSchoolPublication] = useState([]);
