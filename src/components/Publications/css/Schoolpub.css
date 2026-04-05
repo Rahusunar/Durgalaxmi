@@ -5,7 +5,9 @@
 
 .publication-header {
     height: 340px;
-    background: url("../../../assets/images/schoolbg.png") no-repeat center center/cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -61,7 +63,7 @@
     padding-left: 10px;
 }
 
-h1 {
+.Publicationh1 {
     font-size: 50px;
     font-weight: 400;
     padding: 50px 0px 0px 100px;

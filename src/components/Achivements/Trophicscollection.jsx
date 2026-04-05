@@ -47,6 +47,7 @@ function Trophicscollection() {
 
                 <div className="introduction-header">
                     <h4>Achievements &gt; Trophies Collection</h4>
+                    <img src="" alt="" />
                 </div>
                 <div className="Trophics-content">
                     <h2>

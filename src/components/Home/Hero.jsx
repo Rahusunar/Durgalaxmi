@@ -70,11 +70,11 @@ import "swiper/css";
 import "swiper/css/pagination";
 import "swiper/css/navigation";
 import "swiper/css/effect-fade";
-
+import { useTranslation } from "react-i18next";
 function Hero() {
   const [heroImages, setHeroImages] = useState([]);
   const [loading, setLoading] = useState(true);
-
+  const { i18n } = useTranslation();
   useEffect(() => {
     axios
       .get(`${config.BASE_URL}/api/hero-image/`)
@@ -138,7 +138,7 @@ function Hero() {
                 className="hero-img"
               />
               <div className="hero-overlay">
-                <h2>{item.title_en}</h2>
+                <h2>{i18n.language === 'en' ? item.title_en : item.title_ne || "Untitled Hero Image"}</h2>
               </div>
             </div>
           </SwiperSlide>

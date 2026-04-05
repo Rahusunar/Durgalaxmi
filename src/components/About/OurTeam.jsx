@@ -4,6 +4,7 @@ import "../Studentslife/css/leadership.css";
 import "../Style/about/aboutheader.css"
 import Navbar from "../Home/Navbar";
 import Footer from "../Home/Footer";
+import About from './About';
 function OurTeam() {
   return (
       <>
@@ -20,10 +21,9 @@ function OurTeam() {
 
           <div className="studentleader-section">
             <h1>
-              Student <span className="highlights">Leaders</span>
+              Our <span className="highlights">Team</span>
             </h1>
-            <p>Leadership, responsibility, and school spirit.</p>
-
+<p>Meet the faces behind Durgalaxmi who make students future bright and dreams possible.</p>
             <div className="Leader-cards">
 
               <div className="Leaders-card">
@@ -54,8 +54,8 @@ function OurTeam() {
             </div>
           </div>
 
-
-          <div className="student-sidebar">
+<About />
+          {/* <div className="student-sidebar">
             <div className="sidebar-box">
               <div className="sidebar-title">Student Life</div>
 
@@ -67,13 +67,13 @@ function OurTeam() {
                 <li className="active"><a href="/StudentLife/CommunityEngagement">Community Engagement</a></li>
               </ul>
             </div>
-          </div>
+          </div> */}
 
         </div>
 
 
         <div className="HouseLeadership-section">
-          <h1>Clubs and House Leadership</h1>
+          <h1>Academic Team</h1>
 
           <div className="HouseLeader-cards">
 

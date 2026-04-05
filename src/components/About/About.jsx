@@ -15,12 +15,12 @@ function About() {
         </div>
         <div className="below">
             <ul>
-                <li className="items"><Link>{t("About.Links.Introduction")}</Link></li>
-                <li className="items"><Link>{t("About.Links.Principal’s Message")}</Link></li>
-                <li className="items"><Link>{t("About.Links.Chairman’s Message")}</Link></li>
-                <li className="items"><Link>{t("About.Links.Vision, Mission & Values")}</Link></li>
-                <li className="items"><Link>{t("About.Links.Our Team")}</Link></li>
-                <li className="items"><Link>{t("About.Links.History of Durgalaxmi")}</Link></li>
+                <li className="items"><Link to="/about/Introduction/Overview/">{t("About.Links.Introduction")}</Link></li>
+                <li className="items"><Link to="/about/PrinciplesMessage">{t("About.Links.Principal’s Message")}</Link></li>
+                <li className="items"><Link to="/about/ChairPersonMessage">{t("About.Links.Chairman’s Message")}</Link></li>
+                <li className="items"><Link to="/about/VisionMissionValues">{t("About.Links.Vision, Mission & Values")}</Link></li>
+                <li className="items"><Link to="/about/OurTeam">{t("About.Links.Our Team")}</Link></li>
+                <li className="items"><Link to="/about/History">{t("About.Links.History of Durgalaxmi")}</Link></li>
             </ul>
         </div>
     </aside>

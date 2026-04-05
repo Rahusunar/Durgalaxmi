@@ -29,7 +29,7 @@ function Teacherpublication() {
                     <h4>Teacher Publications</h4>
                 </div>
                 <div className="heading">
-                <h1>Publications From <span> Teacher</span></h1>
+                <h1 className="Publicationh1">Publications From <span> Teacher</span></h1>
                 </div>
                 {Teacher.map((item,index)=>(
                     <div className="publicationTeacher-card" key={index}>

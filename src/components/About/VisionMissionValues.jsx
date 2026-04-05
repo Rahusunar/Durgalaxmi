@@ -27,11 +27,11 @@ function VisionMissionValues() {
             <div className="text">
                     <h2>हाम्रो इच्छा घर–घरमा शिक्षा
 </h2>
-                   <p className="p">
                     <h2>Our Vision</h2>
+                   <p className="p">
                     To be a leading institution that empowers students to become lifelong learners, responsible citizens, and future leaders. We envision a nurturing environment where academic excellence, ethical conduct, and holistic development go hand in hand, preparing students to face global challenges with confidence, creativity, and compassion.
                     </p>
-                   <p className="p">
+                   <p className="pV">
                     <ul>
                         <li>To provide a comprehensive and quality education that balances academic rigor with personal growth</li>
                         <li>To foster critical thinking, problem-solving, and innovative skills through interactive and experiential learning.</li>
@@ -41,8 +41,8 @@ function VisionMissionValues() {
                     </ul>
                    
                    </p>
-                   <p className="p">
                      <h2>Our Core Values</h2>
+                   <p className="pV">
                          <ul>
                         <li>To provide a comprehensive and quality education that balances academic rigor with personal growth</li>
                         <li>To foster critical thinking, problem-solving, and innovative skills through interactive and experiential learning.</li>
