@@ -13,7 +13,7 @@ function UpperNav() {
         </div>
         <div className="second">
             <div className="left">
-                <img src={logo} alt="logo " />
+              <a href="/"><img src={logo} alt="logo " /></a>  
                 <div className="text">
                     <h2>{t("UpNav.School Name")}</h2>
                     <p>{t("UpNav.Address")}</p>

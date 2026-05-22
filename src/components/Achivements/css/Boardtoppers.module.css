@@ -250,44 +250,115 @@
   font-weight: 500;
 }
 
-@media (max-width: 992px) {
+
+@media (max-width: 1024px) {
   .Academic-main {
-    flex-direction: column;
-    padding: 30px 30px;
+    padding: 30px 40px;
+    gap: 25px;
   }
 
-  .achiver-cards {
+  .Academic-cards {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .Academic-sidebar {
-    width: 100%;
-  }
-}
-
-
-@media (max-width: 576px) {
-  .Academic-header {
-    height: 240px;
-  }
-
-  .Academic-header h4 {
-    font-size: 20px;
-  }
-
   .studentAcademic-section h1 {
-    font-size: 32px;
+    font-size: 38px;
   }
 
   .class-title {
-    font-size: 28px;
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .Academic-main {
+    flex-direction: column;
+    padding: 25px 20px;
   }
 
-  .achiver-cards {
-    grid-template-columns: 1fr;
+  .Academic-left,
+  .Academic-sidebar {
+    width: 100%;
   }
 
+  .Academic-cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .Academic-header {
+    height: 280px;
+  }
+
+  .Academic-header h4 {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  .studentAcademic-section h1 {
+    font-size: 30px;
+  }
+
+  .class-title {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 576px) {
   .Academic-main {
     padding: 20px 15px;
+    gap: 20px;
+  }
+
+  .Academic-cards {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .Academic-header {
+    height: 220px;
+  }
+
+  .Academic-header h4 {
+    font-size: 18px;
+    padding: 0 10px;
+  }
+
+  .studentAcademic-section h1 {
+    font-size: 24px;
+  }
+
+  .studentAcademic-section p {
+    font-size: 14px;
+  }
+
+  .class-title {
+    font-size: 22px;
+  }
+
+  .Academic-box button {
+    font-size: 14px;
+  }
+
+  .Academic-title {
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .Academic-main {
+    padding: 60px 140px;
+  }
+
+  .Academic-cards {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .studentAcademic-section h1 {
+    font-size: 52px;
+  }
+
+  .class-title {
+    font-size: 42px;
   }
 }

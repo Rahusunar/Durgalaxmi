@@ -1,10 +1,11 @@
 import React from 'react'
-import '../Studentslife/css/Activities.css'
+import '../Studentslife/css/Activities.module.css'
+import "../Style/about/aboutheader.css"
 function Header() {
   return (
     <>
       <div className="introduction-header">
-          <h4>Student Life &gt; Activities </h4>
+          <h4>Academics &gt; Academics Programs </h4>
         </div>
        </>
 

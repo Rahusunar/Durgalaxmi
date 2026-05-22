@@ -48,7 +48,7 @@
 import React from 'react'
 import Navbar from '../Home/Navbar'
 import Footer from '../Home/Footer'
-
+import "../Style/about/aboutheader.css"
 function AcademicsProgram() {
   return (
     <div>

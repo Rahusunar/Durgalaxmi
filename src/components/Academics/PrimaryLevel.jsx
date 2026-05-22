@@ -270,7 +270,7 @@ import Header from "./Header";
 import Sidebar from "../Sidebar";
 import config from '../../config';
 import { useTranslation } from "react-i18next";
-
+import "../Style/about/aboutheader.css"
 export default function PrimaryLevel() {
   const [academics, setAcademics] = useState([]); // all levels from API
   const [activeIndex, setActiveIndex] = useState(0); // selected index
@@ -342,7 +342,7 @@ export default function PrimaryLevel() {
   return (
     <>
       <Navbar />
-      <Header />
+      <Header  />
       <section
         className={`${styles.wrapper} ${inView ? styles.entered : ""}`}
         ref={rootRef}

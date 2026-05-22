@@ -376,9 +376,145 @@
 
 
 
+// import React, { useEffect, useMemo, useState } from "react";
+// import axios from "axios";
+// import "../Achivements/css/Boardtoppers.module.css";
+// import Navbar from "../Home/Navbar";
+// import Footer from "../Home/Footer";
+// import { useTranslation } from "react-i18next";
+// import config from "../../config";
+
+// function Boardtoppers() {
+//   const [achievements, setAchievements] = useState([]);
+//   const [selectedYear, setSelectedYear] = useState(null);
+//   const [loading, setLoading] = useState(true);
+//   const [error, setError] = useState("");
+
+//   const { i18n } = useTranslation();
+//   const isEnglish = i18n.language === "en";
+//   const achieverImg = "/src/assets/images/achiver.png";
+
+//   // Fetch achievements
+//   useEffect(() => {
+//     const fetchAchievements = async () => {
+//       try {
+//         setLoading(true);
+//         const res = await axios.get(`${config.BASE_URL}/achievements/achievements/`);
+//         const data = Array.isArray(res.data) ? res.data : res.data.results || [];
+//         setAchievements(data);
+//       } catch (err) {
+//         setError("Failed to load achievements.");
+//       } finally {
+//         setLoading(false);
+//       }
+//     };
+
+//     fetchAchievements();
+//   }, []);
+
+//   // Compute years in descending order
+//   const years = useMemo(() => {
+//     const uniqueYears = [...new Set(achievements.map(item => item?.years?.year_en).filter(Boolean))];
+//     const sortedYears = uniqueYears.sort((a, b) => Number(b) - Number(a));
+//     // Set the top/latest year as default
+//     if (sortedYears.length && selectedYear === null) setSelectedYear(sortedYears[0]);
+//     return sortedYears;
+//   }, [achievements, selectedYear]);
+
+//   // Filter by selected year
+//   const filteredAchievements = useMemo(() => {
+//     if (!selectedYear) return [];
+//     return achievements.filter(item => Number(item?.years?.year_en) === Number(selectedYear));
+//   }, [achievements, selectedYear]);
+
+//   // Group by class
+//   const groupedByClass = useMemo(() => {
+//     return filteredAchievements.reduce((acc, item) => {
+//       const className = item?.Class?.class_name_en || "Unknown Class";
+//       if (!acc[className]) acc[className] = [];
+//       acc[className].push(item);
+//       return acc;
+//     }, {});
+//   }, [filteredAchievements]);
+
+//   return (
+//     <>
+//       <Navbar />
+
+//       <div className="Academic-section">
+//         <div className="Academic-header">
+//           <h4>Academic &gt; Student Resources</h4>
+//         </div>
+
+//         <div className="Academic-main">
+//           {/* LEFT CONTENT */}
+//           <div className="Academic-left">
+//             <div className="studentAcademic-section">
+//               <h1 className="Achievementsh1">
+//                 Durgalaxmi&apos;s <span className="highlights">High Achievers</span>
+//               </h1>
+//               <p>Let&apos;s have a look at the achievers who make Durgalaxmi shine brighter and brighter.</p>
+//             </div>
+
+//             {loading && <p>Loading achievements...</p>}
+//             {error && <p>{error}</p>}
+//             {!loading && !error && filteredAchievements.length === 0 && <p>No achievements found for this year.</p>}
+
+//             {!loading && !error &&
+//               Object.keys(groupedByClass).map(className => (
+//                 <div className="first" key={className}>
+//                   <h2 className="class-title">
+//                     Achievers From <span className="highlights">{className}</span>
+//                   </h2>
+//                   <div className="Academic-cards">
+//                     {groupedByClass[className].map(item => (
+//                       <div className="Academic-card" key={item.id}>
+//                         <img src={`${config.BASE_URL}${item?.image || achieverImg}`} alt={item?.name_en || "Achiever"} />
+//                         <div className="achievercard">
+//                           <h3>{item?.name_en}</h3>
+//                           <p>{item?.description_en}</p>
+//                           <h6>{isEnglish ? item?.GPA_en : item?.GPA_ne} GPA ({item?.years?.year_en})</h6>
+//                         </div>
+//                       </div>
+//                     ))}
+//                   </div>
+//                 </div>
+//               ))}
+//           </div>
+
+//           {/* SIDEBAR */}
+//           <div className="Academic-sidebar">
+//             <div className="Academic-box">
+//               <div className="Academic-title">Durgalaxmi&apos;s Achievers</div>
+//               <ul>
+//                 {years.map(year => (
+//                   <li key={year}>
+//                     <button
+//                       type="button"
+//                       onClick={() => setSelectedYear(year)}
+//                       className={selectedYear === year ? "active-year" : ""}
+//                     >
+//                       Achievers of {year}
+//                     </button>
+//                   </li>
+//                 ))}
+//               </ul>
+//             </div>
+//           </div>
+//         </div>
+//       </div>
+
+//       <Footer />
+//     </>
+//   );
+// }
+
+// export default Boardtoppers;
+
+
 import React, { useEffect, useMemo, useState } from "react";
 import axios from "axios";
-import "../Achivements/css/Boardtoppers.css";
+import styles from "../Achivements/css/Boardtoppers.module.css";
 import Navbar from "../Home/Navbar";
 import Footer from "../Home/Footer";
 import { useTranslation } from "react-i18next";
@@ -399,8 +535,15 @@ function Boardtoppers() {
     const fetchAchievements = async () => {
       try {
         setLoading(true);
-        const res = await axios.get(`${config.BASE_URL}/achievements/achievements/`);
-        const data = Array.isArray(res.data) ? res.data : res.data.results || [];
+
+        const res = await axios.get(
+          `${config.BASE_URL}/achievements/achievements/`
+        );
+
+        const data = Array.isArray(res.data)
+          ? res.data
+          : res.data.results || [];
+
         setAchievements(data);
       } catch (err) {
         setError("Failed to load achievements.");
@@ -414,25 +557,46 @@ function Boardtoppers() {
 
   // Compute years in descending order
   const years = useMemo(() => {
-    const uniqueYears = [...new Set(achievements.map(item => item?.years?.year_en).filter(Boolean))];
-    const sortedYears = uniqueYears.sort((a, b) => Number(b) - Number(a));
+    const uniqueYears = [
+      ...new Set(
+        achievements
+          .map((item) => item?.years?.year_en)
+          .filter(Boolean)
+      ),
+    ];
+
+    const sortedYears = uniqueYears.sort(
+      (a, b) => Number(b) - Number(a)
+    );
+
     // Set the top/latest year as default
-    if (sortedYears.length && selectedYear === null) setSelectedYear(sortedYears[0]);
+    if (sortedYears.length && selectedYear === null) {
+      setSelectedYear(sortedYears[0]);
+    }
+
     return sortedYears;
   }, [achievements, selectedYear]);
 
   // Filter by selected year
   const filteredAchievements = useMemo(() => {
     if (!selectedYear) return [];
-    return achievements.filter(item => Number(item?.years?.year_en) === Number(selectedYear));
+
+    return achievements.filter(
+      (item) =>
+        Number(item?.years?.year_en) === Number(selectedYear)
+    );
   }, [achievements, selectedYear]);
 
   // Group by class
   const groupedByClass = useMemo(() => {
     return filteredAchievements.reduce((acc, item) => {
-      const className = item?.Class?.class_name_en || "Unknown Class";
+      const className =
+        item?.Class?.class_name_en || "Unknown Class";
+
       if (!acc[className]) acc[className] = [];
+
       acc[className].push(item);
+
       return acc;
     }, {});
   }, [filteredAchievements]);
@@ -441,39 +605,74 @@ function Boardtoppers() {
     <>
       <Navbar />
 
-      <div className="Academic-section">
-        <div className="Academic-header">
+      <div className={styles["Academic-section"]}>
+        <div className={styles["Academic-header"]}>
           <h4>Academic &gt; Student Resources</h4>
         </div>
 
-        <div className="Academic-main">
+        <div className={styles["Academic-main"]}>
           {/* LEFT CONTENT */}
-          <div className="Academic-left">
-            <div className="studentAcademic-section">
-              <h1 className="Achievementsh1">
-                Durgalaxmi&apos;s <span className="highlights">High Achievers</span>
+          <div className={styles["Academic-left"]}>
+            <div className={styles["studentAcademic-section"]}>
+              <h1 className={styles.Achievementsh1}>
+                Durgalaxmi&apos;s{" "}
+                <span className={styles.highlights}>
+                  High Achievers
+                </span>
               </h1>
-              <p>Let&apos;s have a look at the achievers who make Durgalaxmi shine brighter and brighter.</p>
+
+              <p>
+                Let&apos;s have a look at the achievers who make
+                Durgalaxmi shine brighter and brighter.
+              </p>
             </div>
 
             {loading && <p>Loading achievements...</p>}
-            {error && <p>{error}</p>}
-            {!loading && !error && filteredAchievements.length === 0 && <p>No achievements found for this year.</p>}
 
-            {!loading && !error &&
-              Object.keys(groupedByClass).map(className => (
-                <div className="first" key={className}>
-                  <h2 className="class-title">
-                    Achievers From <span className="highlights">{className}</span>
+            {error && <p>{error}</p>}
+
+            {!loading &&
+              !error &&
+              filteredAchievements.length === 0 && (
+                <p>No achievements found for this year.</p>
+              )}
+
+            {!loading &&
+              !error &&
+              Object.keys(groupedByClass).map((className) => (
+                <div
+                  className={styles.first}
+                  key={className}
+                >
+                  <h2 className={styles["class-title"]}>
+                    Achievers From{" "}
+                    <span className={styles.highlights}>
+                      {className}
+                    </span>
                   </h2>
-                  <div className="Academic-cards">
-                    {groupedByClass[className].map(item => (
-                      <div className="Academic-card" key={item.id}>
-                        <img src={`${config.BASE_URL}${item?.image || achieverImg}`} alt={item?.name_en || "Achiever"} />
-                        <div className="achievercard">
+
+                  <div className={styles["Academic-cards"]}>
+                    {groupedByClass[className].map((item) => (
+                      <div
+                        className={styles["Academic-card"]}
+                        key={item.id}
+                      >
+                        <img
+                          src={`${config.BASE_URL}${item?.image || achieverImg}`}
+                          alt={item?.name_en || "Achiever"}
+                        />
+
+                        <div className={styles.achievercard}>
                           <h3>{item?.name_en}</h3>
+
                           <p>{item?.description_en}</p>
-                          <h6>{isEnglish ? item?.GPA_en : item?.GPA_ne} GPA ({item?.years?.year_en})</h6>
+
+                          <h6>
+                            {isEnglish
+                              ? item?.GPA_en
+                              : item?.GPA_ne}{" "}
+                            GPA ({item?.years?.year_en})
+                          </h6>
                         </div>
                       </div>
                     ))}
@@ -483,16 +682,23 @@ function Boardtoppers() {
           </div>
 
           {/* SIDEBAR */}
-          <div className="Academic-sidebar">
-            <div className="Academic-box">
-              <div className="Academic-title">Durgalaxmi&apos;s Achievers</div>
+          <div className={styles["Academic-sidebar"]}>
+            <div className={styles["Academic-box"]}>
+              <div className={styles["Academic-title"]}>
+                Durgalaxmi&apos;s Achievers
+              </div>
+
               <ul>
-                {years.map(year => (
+                {years.map((year) => (
                   <li key={year}>
                     <button
                       type="button"
                       onClick={() => setSelectedYear(year)}
-                      className={selectedYear === year ? "active-year" : ""}
+                      className={
+                        selectedYear === year
+                          ? styles["active-year"]
+                          : ""
+                      }
                     >
                       Achievers of {year}
                     </button>

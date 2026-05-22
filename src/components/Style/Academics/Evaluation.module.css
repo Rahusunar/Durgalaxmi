@@ -1,0 +1,130 @@
+.EvaluationContainer {
+  margin: 2rem 3rem;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-direction: column;
+  font-family: 'Nunito', sans-serif;
+}
+
+/* paragraph base */
+.EvaluationContainer p {
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+/* sections */
+.first {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 1rem 6rem;
+}
+
+.second {
+  margin: 1rem 6rem;
+}
+
+.third {
+  margin: 1rem 6rem;
+}
+
+/* buttons */
+.fourth {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  margin: 1rem 6rem;
+  flex-wrap: wrap;
+}
+
+.fourth button {
+  background-color: #0059FF;
+  padding: 0.5rem 3rem;
+  color: #FBF50E;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  border-radius: 6px;
+}
+
+.fourth button li {
+  color: white;
+}
+
+/* ===========================
+   RESPONSIVE BREAKPOINTS
+   =========================== */
+
+/* Tablets */
+@media (max-width: 992px) {
+  .EvaluationContainer {
+    margin: 1.5rem 1.5rem;
+  }
+
+  .first,
+  .second,
+  .third,
+  .fourth {
+    margin: 1rem 2rem;
+  }
+
+  .first {
+    font-size: 1.3rem;
+  }
+
+  .fourth {
+    justify-content: flex-start;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .EvaluationContainer {
+    margin: 1rem;
+  }
+
+  .first,
+  .second,
+  .third,
+  .fourth {
+    margin: 0.8rem 1rem;
+  }
+
+  .first {
+    font-size: 1.1rem;
+  }
+
+  .EvaluationContainer p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+
+  .fourth {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .fourth button {
+    width: 100%;
+    padding: 0.7rem;
+    font-size: 0.95rem;
+  }
+}
+
+/* Small phones */
+@media (max-width: 400px) {
+  .first {
+    font-size: 1rem;
+  }
+
+  .EvaluationContainer p {
+    font-size: 0.9rem;
+  }
+
+  .fourth button {
+    font-size: 0.85rem;
+    padding: 0.6rem;
+  }
+}

@@ -92,7 +92,7 @@
 // }
 
 
-// src/components/NewsDetail/DetailNewsAndEvents.jsx
+// // src/components/NewsDetail/DetailNewsAndEvents.jsx
 import React, { useEffect, useState } from "react";
 import { useParams, useLocation, useNavigate } from "react-router-dom";
 import Sidebar from "../Sidebar";
@@ -105,8 +105,8 @@ import config from '../../config';
 
 const API_BASE = `${config.BASE_URL}/api/Notices`; // change if needed
 const LIST_ENDPOINT = `${API_BASE}/news-events/`;
-const ITEM_ENDPOINT = (id) => `${API_BASE}/news/${id}/`;
-
+// const ITEM_ENDPOINT = (id) => `${API_BASE}/news/${id}/`;
+const ITEM_ENDPOINT = (id) => `${API_BASE}/news-events/${id}/`;
 export default function DetailNewsAndEvents() {
   const { id } = useParams();
   const location = useLocation();
@@ -246,7 +246,8 @@ export default function DetailNewsAndEvents() {
               const n = notices[idx];
               if (!n) return;
               // navigate and pass the selected item + the whole list to avoid re-fetch
-              navigate(`/news/${n.id}`, { state: { item: n, items: notices } });
+              // navigate(`/news/${n.id}`, { state: { item: n, items: notices } });
+              navigate(`/news-events/${n.id}`, { state: { item: n, items: notices } });
             }}
           />
           {loadingList && <div style={{ padding: 8 }}>Loading sidebar…</div>}
@@ -258,3 +259,4 @@ export default function DetailNewsAndEvents() {
     </>
   );
 }
+

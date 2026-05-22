@@ -116,7 +116,7 @@ export default function NewsList() {
 
                 {/* Pass whole item and whole items list to avoid extra fetch in detail page */}
                 <Link
-                  to={`/NewsAndEvents/${item.id}`}
+                  to={`/news-events/${item.id}`}
                   state={{ item, items }}
                   className={styles.readMore}
                 >

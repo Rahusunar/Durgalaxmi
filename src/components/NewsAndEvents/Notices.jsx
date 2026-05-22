@@ -125,7 +125,10 @@ const Notices = () => {
             <>
               <div className={styles.noticesGrid}>
                 {visibleNotices.map((n) => (
-                  <NoticeCard key={n.id} notice={n} lang={lang} />
+                  <Link key={n.id} to={`/notices/${n.id}`}>
+
+                    <NoticeCard key={n.id} notice={n} lang={lang} />
+                  </Link>
                 ))}
               </div>
 

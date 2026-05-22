@@ -1,4 +1,3 @@
-
 // import '../Style/HomePage/Footer.css'
 // import {
 //   FaFacebookF,
@@ -105,9 +104,8 @@
 
 // export default Footer;
 
-
-
-import '../Style/HomePage/Footer.css'
+import "../Style/HomePage/Footer.css";
+import websaathy from "../../assets/images/3d_websaathy.png";
 import {
   FaFacebookF,
   FaInstagram,
@@ -116,25 +114,20 @@ import {
   FaEnvelope,
   FaMapMarkerAlt,
 } from "react-icons/fa";
-import { LinkPreview } from '../ui/link-preview';
-import logo2 from '../../assets/images/logo2.png'
-import websaathy from '../../assets/images/websaathy.png'
-import Qr from '../../assets/images/Qr.png'
+import { LinkPreview } from "../ui/link-preview";
+import logo2 from "../../assets/images/logo2.png";
+// import websaathy from '../../assets/images/websaathy.png'
+import Qr from "../../assets/images/Qr.png";
 const Footer = () => {
   return (
     <footer className="footer">
       <div className="footer-container">
-
         <div className="footer-about">
-          <img
-            src={logo2}
-            alt="School Logo"
-            className="footer-logo"
-          />
+          <img src={logo2} alt="School Logo" className="footer-logo" />
           <p>
-            Established to deliver quality education, Durgalaxmi Model
-            Secondary School is recognized for academic discipline and
-            consistent performance.
+            Established to deliver quality education, Durgalaxmi Model Secondary
+            School is recognized for academic discipline and consistent
+            performance.
           </p>
 
           <div className="footer-social">
@@ -148,12 +141,24 @@ const Footer = () => {
         <div className="footer-links">
           <h3>Quick Links</h3>
           <ul>
-            <li>Home</li>
-            <li>About</li>
-            <li>Academics</li>
-            <li>Gallery</li>
-            <li>Scholarships</li>
-            <li>Board Toppers</li>
+            <a href="/">
+              <li>Home</li>
+            </a>
+            <a href="/about/Introduction/Overview/">
+              <li>About</li>
+            </a>
+            <a href="/Academics/AcademicsProgram">
+              <li>Academics</li>
+            </a>
+            <a href="/Gallery">
+              <li>Gallery</li>
+            </a>
+            <a href="/Academics/ScholarshipsProgram">
+              <li>Scholarships</li>
+            </a>
+            <a href="/Achievements/Boardtoppers">
+              <li>Board Toppers</li>
+            </a>
           </ul>
         </div>
 
@@ -161,12 +166,24 @@ const Footer = () => {
         <div className="footer-links">
           <h3>Resources</h3>
           <ul>
-            <li>Notice</li>
-            <li>Calender</li>
-            <li>Publication</li>
-            <li>News</li>
-            <li>Download Center</li>
-            <li>Bus Routes</li>
+            <a href="/Notices">
+              <li>Notice</li>
+            </a>
+            <a href="/calender">
+              <li>Calender</li>
+            </a>
+            <a href="/Publications/Schoolpublication">
+              <li>Publication</li>
+            </a>
+            <a href="/NewsAndEvents">
+              <li>News</li>
+            </a>
+            <a href="/Academics/LearningResources">
+              <li>Download Center</li>
+            </a>
+            <a href="/BusRoutes">
+              <li>Bus Routes</li>
+            </a>
           </ul>
         </div>
 
@@ -186,34 +203,19 @@ const Footer = () => {
       </div>
 
       {/* Bottom Bar */}
-      <div className="footer-powered-mobile">
-        <div className="powered-left">
-          <h4>Powered By</h4>
-          <img src={websaathy} alt="WebSaathy" className="powered-logo" />
-        </div>
-
-        <div className="powered-right">
-          <img src={Qr} alt="QR Code" className="powered-qr" />
-        </div>
-      </div>
 
       <div className="footer-bottom">
         <p>
           © Copyright 2082 Durgalaxmi Model Secondary School | All Rights
           Reserved
         </p>
-        <div className="made">
-          <p>
-            Made By :-{" "}
-            <a
-              href="https://websaathy.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-bold"
-            >
-              websaathy
+        <div className="bottom-right">
+          
+            <span>Made By :- </span>
+            <a href="https://websaathy.com/">
+              <img className="websaathy" src={websaathy} alt="WebSaathy" />
             </a>
-          </p>
+          
         </div>
       </div>
     </footer>

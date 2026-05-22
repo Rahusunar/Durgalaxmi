@@ -93,8 +93,9 @@ import Footer from '../Home/Footer';
 import Top from '../Top';
 import config from '../../config';
 import { useTranslation } from "react-i18next";
-
+import "../Style/about/aboutheader.css"
 function LearningResources() {
+  const BaseApi = config.BASE_URL;
   const { t,i18n} = useTranslation();
   const [resources, setResources] = useState([]);
   const [searchTerm, setSearchTerm] = useState('');
@@ -182,7 +183,7 @@ function LearningResources() {
           <thead>
             <tr>
               <th>S.N</th>
-              <th><th>{t("Academic.LearningResources.Class")}</th></th>
+              <th>{t("Academic.LearningResources.Class")}</th>
               <th>{t("Academic.LearningResources.Title")}</th>
               <th>{t("Academic.LearningResources.File")}</th>
               
@@ -197,13 +198,13 @@ function LearningResources() {
                 <td>
                   <button
                     className={styles.viewButton}
-                    onClick={() => handleView(`http://127.0.0.1:8000${item.pdf_file}`)}
+                    onClick={() => handleView(`${BaseApi}${item.pdf_file}`)}
                   >
                     {t("Academic.LearningResources.Click to view")}
                   </button>
                   <button
                     className={styles.downloadButton}
-                    onClick={() => handleDownload(`http://127.0.0.1:8000${item.pdf_file}`)}
+                    onClick={() => handleDownload(`${BaseApi}${item.pdf_file}`)}
                   > 
                     {t("Academic.LearningResources.Click to download")}
                     

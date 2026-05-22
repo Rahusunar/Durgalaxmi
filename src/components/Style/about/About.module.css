@@ -1,0 +1,96 @@
+.aside {
+  font-family: "Nunito", sans-serif;
+  margin: 3.8rem 3rem;
+  
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  border-radius: 1rem;
+  width: 310px;
+  height: 388px;
+}
+
+/* Top section */
+.top {
+  background-color: #0059ff;
+  border-radius: 0.3rem;
+  width: 100%;
+}
+
+.top h2 {
+  text-align: start;
+  font-size: 18px;
+  font-weight: 700;
+  padding: 1rem 1.5rem;
+  color: #ffffff;
+}
+
+/* Below section */
+.below {
+  width: 100%;
+}
+
+.below ul {
+  list-style: none;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+.below li {
+  border-radius: 0.3rem;
+  border: 1px solid #bcbcbc;
+  width: 100%;
+  padding: 1rem 1.5rem;
+  background-color: #efefef;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-bottom: 8px;
+}
+
+.below li a {
+  text-decoration: none;
+  color: #404040;
+  font-size: 18px;
+  font-weight: 400;
+  display: block;
+}
+
+/* Hover effect */
+.below li:hover {
+  background-color: #f6ea22;
+}
+
+/* Click animation */
+.below li:active {
+  transform: scale(0.97);
+}
+
+/* Active link */
+.activeLi {
+  background-color: #f6ea22;
+}
+
+.activeLi a {
+  font-weight: 700;
+  color: #404040;
+}
+
+/* Community header */
+.communityHeader {
+  height: 340px;
+  background: url("/src/assets/images/schoolbg.png") no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+  .aside {
+    position: relative;
+    transform: translate(40%, -2%);
+  }
+}

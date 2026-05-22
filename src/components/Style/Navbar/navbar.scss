@@ -11,8 +11,8 @@
   color: white;
   display: flex;
   align-items: center;
-  font-size: 0.7rem;
-  padding: 0.3rem 0.3rem;
+  font-size: 0.5rem;
+  padding: 0.3rem 2.2rem;
   gap: 0.3rem;
 }
 
@@ -309,6 +309,7 @@
   cursor: pointer;
 }
 
+
 /* ================= HERO ================= */
 
 .hero {
@@ -332,7 +333,7 @@
   display: flex;
 
   .left {
-    width: 15%;
+    width: 10vmax;
     background-color: #f6ea22;
     color: black;
     display: flex;
@@ -343,7 +344,7 @@
   }
 
   .right {
-    width: 85%;
+    width: 100%;
     background-color: #0059ff;
     color: white;
     padding: 0.5rem 1.5rem;

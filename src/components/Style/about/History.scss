@@ -1,30 +1,30 @@
-// @mixin flexcol{
-//     display: flex;
-//     flex-direction: column;
-//     align-items: flex-start;
-// }
-// @mixin flexrow{
-//     display: flex;
+// // @mixin flexcol{
+// //     display: flex;
+// //     flex-direction: column;
+// //     align-items: flex-start;
+// // }
+// // @mixin flexrow{
+// //     display: flex;
 
     
-// }
-// #Container{
-//     @include flexrow;
-//     width: 100%;
-//     font-family: Nunito;
-//     margin: 1.5rem 6.5rem;
+// // }
+// // #Container{
+// //     @include flexrow;
+// //     width: 100%;
+// //     font-family: Nunito;
+// //     margin: 1.5rem 6.5rem;
     
-//     gap: 1rem;
-//     background-color: aquamarine;
+// //     gap: 1rem;
+// //     background-color: aquamarine;
 
-//     main{
-//         width: 50%;
-//         @include flexcol;
-//         background-color: black;
-//     }
+// //     main{
+// //         width: 50%;
+// //         @include flexcol;
+// //         background-color: black;
+// //     }
     
  
-// }
+// // }
 
 
 main{
@@ -47,8 +47,7 @@ main{
             font-size: 20px;
             font-weight: 500;
            
-            // width: 100%;
-            // height: 100%;
+           
 
         }
         img{
@@ -215,3 +214,4 @@ main{
 .container .bottom{
     margin-top: 2rem;
 }
+

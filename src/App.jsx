@@ -53,7 +53,8 @@ function App() {
       <Route path='/Notices' element={<Notices/>}/>
       <Route path="/notices/:id" element={<NoticeDetail  />} />
       <Route path='/NewsAndEvents' element={<NewsAndEvents/>}/>
-      <Route path='/NewsAndEvents/:id' element={<DetailNewsAndEvents/>}/>
+      <Route path='/news-events/:id' element={<DetailNewsAndEvents/>}/>
+    
       <Route path='/Gallery' element={<Gallery/>}/>
       <Route path='/BusRoutes' element={<Bus_Routes/>}/>
       <Route path='/StudentLife/Activities' element={<Activities/>}/>

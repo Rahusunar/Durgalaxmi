@@ -2,7 +2,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import Navbar from "../Home/Navbar";
 import Footer from "../Home/Footer";
-import "../Studentslife/css/community.css"
+import "../Style/about/aboutheader.css"
 const facilities = [
   {
     title: "Smart Classrooms",
@@ -92,8 +92,8 @@ function FacilitiesShowcase() {
     <>
     <Navbar/>
 
-      <div className="Community-header">
-                <h4>Student Life &gt; Community Engagement </h4>
+      <div className="introduction-header">
+                <h4>Student Life &gt; Facilities </h4>
       </div>
     <div className="facilitiesPage">
       <style>{`
@@ -110,7 +110,7 @@ function FacilitiesShowcase() {
         }
 
         .facilitiesPage .pageWrap {
-          width: min(1120px, calc(100% - 32px));
+          width: min(1300px, calc(100% - 32px));
           margin: 0 auto;
           padding: 22px 0 56px;
         }
@@ -146,7 +146,7 @@ function FacilitiesShowcase() {
         .facilitiesPage .grid {
           display: grid;
           grid-template-columns: repeat(3, minmax(0, 1fr));
-          gap: 22px;
+          gap: 2.5rem;
           margin-top: 24px;
         }
 

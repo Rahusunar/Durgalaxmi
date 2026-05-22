@@ -6,6 +6,7 @@ import trophy from '../../assets/trophy.png';
 import Navbar from '../Home/Navbar';
 import Footer from '../Home/Footer';
 import Top from '../Top'
+import "../Style/about/aboutheader.css"
 function ScholarshipsPrograms() {
   return (
     <div>
